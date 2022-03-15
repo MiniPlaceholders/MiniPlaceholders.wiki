@@ -69,13 +69,13 @@ It will only filter with the existing filters, if the class filter is null, it w
 
 ### Expansion Registration
 
-You can register the expansion for use in MiniPlaceholders main class static methods with
+You can register the expansion for use in MiniPlaceholders main class static methods.
 
+You need to create the expansion first. This expansion can be used [Standalone](https://github.com/4drian3d/MiniPlaceholders/wiki/Integration)
 ```JAVA
-\\ You need to create the expansion first
-\\ this expansion can be used standalone, the guide is in "Integrating with your plugin guide
+// Expansion creation
 Expansion expansion = builder.build();
 
-\\ Here you can register the expansion
+// Here you can register the expansion
 expansion.register();
 ```
