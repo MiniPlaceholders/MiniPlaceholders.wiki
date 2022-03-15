@@ -7,40 +7,61 @@
 ### Server Expansion
 
 `<server_name>`
+Shows you the name of the server
 
 `<server_version>`
+Shows you the server version
 
 `<server_online>`
+Shows you the number of online users
 
 `<server_max_players>`
+Shows you the maximum number of users that can enter the server
 
 `<server_unique_joins>`
+Shows you the number of users who have ever logged in to the server
+
+**Be careful with this placeholder, it can be quite heavy depending on the number of registered players**
 
 `<server_tps_1>`
+Shows you the ticks per second of the server 1 minute ago
 
 `<server_tps_5>`
+Shows you the ticks per second of the server 5 minutes ago
 
 `<server_tps_15>`
+Shows you the ticks per second of the server 15 minutes ago
 
 `<server_mspt>`
+Shows you the delay in milliseconds elapsed per current tick
 
 `<server_has_whitelist>`
+Returns true if the server has whitelist, otherwise false
 
 `<server_total_chunks>`
+Returns the total number of chunks loaded
 
 `<server_total_entities>`
+Returns the total number of loaded entities
 
 `<server_datapack_list>`
+Returns the list of enabled datapacks
 
 `<server_datapack_count>`
+Returns the number of enabled datapacks
 
 
 ### Proxy Expansion
 
 `<proxy_online_players:(server)>`
+Returns the number of connected users.
+Optionally accepts a server value to show the number of connected users on that server
 
 `<proxy_server_count>`
+Returns the number of registered servers
 
 `<proxy_is_player_online:[player]>`
+Returns true if the player is connected, otherwise false
 
 `<proxy_version>`
+Return version of Velocity
