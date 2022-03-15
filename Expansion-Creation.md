@@ -60,12 +60,22 @@ In the builder you are provided with filters to ensure that whether or not the a
 builder.filter(Player.class);
 ```
 
-In addition, you can filter by means of a BiPredicate for better filtering. This filter will be performed after the class filter in case it is not null, so you can also cast without problems here
+In addition, you can filter by means of a Predicate for better filtering. This filter will be performed after the class filter in case it is not null, so you can also cast without problems here
 ```JAVA
 builder.filter(aud -> aud instanceof Player && aud instanceof Identified);
 ```
 
-It will only filter with the existing filters, if the class filter is null, it will only filter by the BiPredicate, and if both are null, no audience filtering will be performed
+It will only filter with the existing filters, if the class filter is null, it will only filter by the Predicate, and if both are null, no audience filtering will be performed
 
 ### Expansion Registration
 
+You can register the expansion for use in MiniPlaceholders main class static methods with
+
+```JAVA
+\\ You need to create the expansion first
+\\ this expansion can be used standalone, the guide is in "Integrating with your plugin guide
+Expansion expansion = builder.build();
+
+\\ Here you can register the expansion
+expansion.register();
+```
