@@ -28,8 +28,8 @@ repositories {
 #### Maven
 ```xml
 <dependency>
-    <groupId>com.github.4drian3d.MiniPlaceholders</groupId>
-    <artifactId>miniplaceholders-api</artifactId>
+    <groupId>com.github.4drian3d</groupId>
+    <artifactId>MiniPlaceholders</artifactId>
     <version>1.0.0</version>
 </dependency>
 ```
@@ -37,6 +37,6 @@ repositories {
 #### Gradle
 ```kotlin
 dependencies {
-    implementation("com.github.4drian3d.MiniPlaceholders:miniplaceholders-api:1.0.0")
+    implementation("com.github.4drian3d:MiniPlaceholders:1.0.0")
 }
 ```
