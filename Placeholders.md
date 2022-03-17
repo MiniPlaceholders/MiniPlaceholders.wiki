@@ -65,3 +65,24 @@ Returns true if the player is connected, otherwise false
 
 `<proxy_version>`
 Return version of Velocity
+
+## External
+
+### LuckPerms
+**Platform independient**
+
+`<luckperms_prefix>`
+
+`<luckperms_suffix>`
+
+`<luckperms_has_permission>`
+
+`<luckperms_check_permission>`
+
+`<luckperms_in_group>`
+
+`<luckperms_inherited_groups>`
+
+`<luckperms_primary_group_name>`
+
+`<luckperms_inherits_group>`
