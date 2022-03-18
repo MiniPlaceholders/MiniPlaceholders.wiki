@@ -110,21 +110,21 @@ This expansion does not require any plugin to work.
 `<player_tab_footer>`
 #### Paper
 
-<player_name>
+`<player_name>`
 
-<player_displayname>
+`<player_displayname>`
 
-<player_ping>
+`<player_ping>`
 
-<player_client>
+`<player_client>`
 
-<player_world>
+`<player_world>`
 
-<player_team>
+`<player_team>`
 
-<player_tab_header>
+`<player_tab_header>`
 
-<player_tab_footer>
+`<player_tab_footer>`
 
 ### [LuckPerms](https://github.com/4drian3d/LuckPerms-Expansion)
 **Platform independient**
