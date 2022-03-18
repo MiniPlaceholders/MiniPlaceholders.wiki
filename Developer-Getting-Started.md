@@ -37,6 +37,6 @@ repositories {
 #### Gradle
 ```kotlin
 dependencies {
-    implementation("com.github.4drian3d:MiniPlaceholders:1.0.0")
+    compileOnly("com.github.4drian3d:MiniPlaceholders:1.0.0")
 }
 ```
