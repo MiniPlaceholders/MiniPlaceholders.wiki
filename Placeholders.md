@@ -87,6 +87,45 @@ Return version of Velocity
 
 ## External
 
+### [Player](https://github.com/4drian3d/Player-Expansion)
+
+This expansion does not require any plugin to work.
+
+#### Velocity
+
+`<player_name>`
+
+`<player_client>`
+
+`<player_ping>`
+
+`<player_locale>`
+
+`<player_current_server>`
+
+`<player_mods>`
+
+`<player_tab_header>`
+
+`<player_tab_footer>`
+#### Paper
+
+<player_name>
+
+<player_displayname>
+
+<player_ping>
+
+<player_client>
+
+<player_world>
+
+<player_team>
+
+<player_tab_header>
+
+<player_tab_footer>
+
 ### [LuckPerms](https://github.com/4drian3d/LuckPerms-Expansion)
 **Platform independient**
 
