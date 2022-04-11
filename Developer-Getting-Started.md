@@ -4,9 +4,10 @@ Requires Paper 1.18.2 and higher, and Velocity 3.1.2 and higher
 
 To continue, you first need knowledge of [MiniMessage](https://docs.adventure.kyori.net/minimessage/index.html)
 
+To use MiniPlaceholders API, you need Java 11 at least
+
 **Remember not to shade or relocate MiniMessage, as the platforms on which MiniPlaceholders run already have MiniMessage built in**
 
-### Repository
 #### Maven
 ```xml
 <repositories>
@@ -17,6 +18,14 @@ To continue, you first need knowledge of [MiniMessage](https://docs.adventure.ky
 </repositories>
 ```
 
+```xml
+<dependency>
+    <groupId>com.github.4drian3d</groupId>
+    <artifactId>MiniPlaceholders</artifactId>
+    <version>1.0.1</version>
+</dependency>
+```
+
 #### Gradle
 ```kotlin
 repositories {
@@ -24,19 +33,8 @@ repositories {
 }
 ```
 
-### Dependency
-#### Maven
-```xml
-<dependency>
-    <groupId>com.github.4drian3d</groupId>
-    <artifactId>MiniPlaceholders</artifactId>
-    <version>1.0.0</version>
-</dependency>
-```
-
-#### Gradle
 ```kotlin
 dependencies {
-    compileOnly("com.github.4drian3d:MiniPlaceholders:1.0.0")
+  compileOnly("com.github.4drian3d:MiniPlaceholders:1.0.1")
 }
 ```
