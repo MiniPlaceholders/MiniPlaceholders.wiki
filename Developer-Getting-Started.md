@@ -22,7 +22,7 @@ To use MiniPlaceholders API, you need Java 11 at least
 <dependency>
     <groupId>com.github.4drian3d</groupId>
     <artifactId>MiniPlaceholders</artifactId>
-    <version>1.0.1</version>
+    <version>1.3.1</version>
 </dependency>
 ```
 
@@ -35,6 +35,6 @@ repositories {
 
 ```kotlin
 dependencies {
-  compileOnly("com.github.4drian3d:MiniPlaceholders:1.1.1")
+  compileOnly("com.github.4drian3d:MiniPlaceholders:1.3.1")
 }
 ```
