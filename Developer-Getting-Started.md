@@ -8,6 +8,9 @@ To use MiniPlaceholders API, you need Java 17 at least
 
 **Remember not to shade or relocate MiniMessage, as the platforms on which MiniPlaceholders run already have MiniMessage built in**
 
+## API Module ![](https://img.shields.io/maven-central/v/io.github.miniplaceholders/miniplaceholders-api?style=flat-square)
+**[Javadocs](https://javadoc.io/doc/io.github.miniplaceholders/miniplaceholders-api)** 
+
 #### Maven
 ```xml
 <dependency>
@@ -28,7 +31,8 @@ dependencies {
 }
 ```
 
-## Kotlin Extra
+## Kotlin Extra ![](https://img.shields.io/maven-central/v/io.github.miniplaceholders/miniplaceholders-kotlin-ext?style=flat-square)
+**[Javadocs](https://javadoc.io/doc/io.github.miniplaceholders/miniplaceholders-kotlin-ext)** 
 
 Kotlin Extra is an API submodule that makes it easy to develop Expansions in Kotlin environments.
 
