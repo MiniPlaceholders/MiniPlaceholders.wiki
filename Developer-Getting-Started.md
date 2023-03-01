@@ -24,7 +24,7 @@ repositories {
 }
 
 dependencies {
-  compileOnly("com.github.miniplaceholders:miniPlaceholders:2.0.0")
+  compileOnly("com.github.miniplaceholders:miniPlaceholders-api:2.0.0")
 }
 ```
 
@@ -33,3 +33,14 @@ dependencies {
 Kotlin Extra is an API submodule that makes it easy to develop Expansions in Kotlin environments.
 
 It can only be used in environments that provide kotlin-stdlib, such as Krypton, or with plugins that provide it, such as [MCKotlin](https://modrinth.com/plugin/mckotlin)
+
+#### Gradle
+```kotlin
+repositories {
+  mavenCentral()
+}
+
+dependencies {
+  compileOnly("com.github.miniplaceholders:miniPlaceholders-kotlin-ext:2.0.0")
+}
+```
