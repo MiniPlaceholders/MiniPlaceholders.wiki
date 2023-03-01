@@ -1,40 +1,35 @@
 MiniPlaceholders is a plugin that allows you to register global placeholders based on Adventure Components to be used in other plugin instances.
 
-Requires Paper 1.18.2 and higher, and Velocity 3.1.2 and higher
+Requires Paper 1.19.3 and higher, and Velocity 3.1.2 and higher
 
 To continue, you first need knowledge of [MiniMessage](https://docs.adventure.kyori.net/minimessage/index.html)
 
-To use MiniPlaceholders API, you need Java 11 at least
+To use MiniPlaceholders API, you need Java 17 at least
 
 **Remember not to shade or relocate MiniMessage, as the platforms on which MiniPlaceholders run already have MiniMessage built in**
 
 #### Maven
 ```xml
-<repositories>
-    <repository>
-        <id>jitpack.io</id>
-        <url>https://jitpack.io</url>
-    </repository>
-</repositories>
-```
-
-```xml
 <dependency>
-    <groupId>com.github.4drian3d</groupId>
-    <artifactId>MiniPlaceholders</artifactId>
-    <version>1.3.1</version>
+    <groupId>com.github.miniplaceholders</groupId>
+    <artifactId>miniplaceholders-api</artifactId>
+    <version>2.0.0</version>
 </dependency>
 ```
 
 #### Gradle
 ```kotlin
 repositories {
-  maven("https://jitpack.io")
+  mavenCentral()
+}
+
+dependencies {
+  compileOnly("com.github.miniplaceholders:miniPlaceholders:2.0.0")
 }
 ```
 
-```kotlin
-dependencies {
-  compileOnly("com.github.4drian3d:MiniPlaceholders:1.3.1")
-}
-```
+## Kotlin Extra
+
+Kotlin Extra is an API submodule that makes it easy to develop Expansions in Kotlin environments.
+
+It can only be used in environments that provide kotlin-stdlib, such as Krypton, or with plugins that provide it, such as [MCKotlin](https://modrinth.com/plugin/mckotlin)
