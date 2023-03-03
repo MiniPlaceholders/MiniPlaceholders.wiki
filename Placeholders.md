@@ -89,7 +89,7 @@ Return version of Velocity
 
 ### [Player](https://github.com/4drian3d/Player-Expansion)
 
-This expansion does not require any plugin to work.
+*This expansion does not require any plugin to work.*
 
 #### Velocity
 
@@ -125,6 +125,12 @@ This expansion does not require any plugin to work.
 `<player_tab_header>`
 
 `<player_tab_footer>`
+
+### [Expresions](https://github.com/Sliman4/Expressions-Expansion)
+
+*This expansion does not require any plugin to work.*
+
+Check all available placeholders of this expansion [here](https://github.com/Sliman4/Expressions-Expansion#expressions-expansion)
 
 ### [LuckPerms](https://github.com/4drian3d/LuckPerms-Expansion)
 **Platform independient**
