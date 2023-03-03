@@ -14,7 +14,7 @@ To use MiniPlaceholders API, you need Java 17 at least
 #### Maven
 ```xml
 <dependency>
-    <groupId>com.github.miniplaceholders</groupId>
+    <groupId>io.github.miniplaceholders</groupId>
     <artifactId>miniplaceholders-api</artifactId>
     <version>2.0.0</version>
 </dependency>
@@ -27,7 +27,7 @@ repositories {
 }
 
 dependencies {
-  compileOnly("com.github.miniplaceholders:miniPlaceholders-api:2.0.0")
+  compileOnly("io.github.miniplaceholders:miniPlaceholders-api:2.0.0")
 }
 ```
 
@@ -45,6 +45,6 @@ repositories {
 }
 
 dependencies {
-  compileOnly("com.github.miniplaceholders:miniPlaceholders-kotlin-ext:2.0.0")
+  compileOnly("io.github.miniplaceholders:miniPlaceholders-kotlin-ext:2.0.0")
 }
 ```
