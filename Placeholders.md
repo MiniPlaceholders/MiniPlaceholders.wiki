@@ -186,6 +186,6 @@ Check all available placeholders of this expansion [here](https://github.com/Sli
 
 #### `<clientcatcher_mods>`
 
-#### `<clientcatcher_player_client:(player name)>`
+#### `<clientcatcher_player_client:[player name]>`
 
-#### `<clientcatcher_player_mods:(player name)>`
+#### `<clientcatcher_player_mods:[player name]>`
