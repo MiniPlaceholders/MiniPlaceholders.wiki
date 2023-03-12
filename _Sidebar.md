@@ -1,6 +1,15 @@
 ## Users
 * [Getting Started](https://github.com/4drian3d/MiniPlaceholders/wiki/User-Getting-Started)
 * [Placeholders](https://github.com/4drian3d/MiniPlaceholders/wiki/Placeholders)
+  * [Server](https://github.com/MiniPlaceholders/MiniPlaceholders/wiki/Placeholders#server-expansion)
+  * [Proxy](https://github.com/MiniPlaceholders/MiniPlaceholders/wiki/Placeholders#proxy-expansion)
+  * [Player](https://github.com/MiniPlaceholders/MiniPlaceholders/wiki/Placeholders#player)
+  * [Expresions](https://github.com/MiniPlaceholders/MiniPlaceholders/wiki/Placeholders#expresions)
+  * [LuckPerms](https://github.com/MiniPlaceholders/MiniPlaceholders/wiki/Placeholders#luckperms)
+  * [ChatRegulator](https://github.com/MiniPlaceholders/MiniPlaceholders/wiki/Placeholders#chatregulator)
+  * [AuthMeVelocity](https://github.com/MiniPlaceholders/MiniPlaceholders/wiki/Placeholders#authmevelocity)
+  * [ClientCatcher](https://github.com/MiniPlaceholders/MiniPlaceholders/wiki/Placeholders#clientcatcher)
+* [Compatible Plugins]()
 * [Commands](https://github.com/4drian3d/MiniPlaceholders/wiki/Commands)
 ## Developers
 * [Getting Started](https://github.com/4drian3d/MiniPlaceholders/wiki/Developer-Getting-Started)
