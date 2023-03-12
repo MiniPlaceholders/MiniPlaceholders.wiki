@@ -1,189 +1,191 @@
-# Expansions Available
 () = Optional
 
 [] = Required
 
-## Built-in
-### Server Expansion
+# Built-in
+## Server Expansion
 
 
-`<server_name>`
+### `<server_name>`
 
 Shows you the name of the server
 
-`<server_version>`
+### `<server_version>`
 
 Shows you the server version
 
-`<server_online>`
+### `<server_online>`
 
 Shows you the number of online users
 
-`<server_max_players>`
+### `<server_max_players>`
 
 Shows you the maximum number of users that can enter the server
 
-`<server_unique_joins>`
+### `<server_unique_joins>`
 
 Shows you the number of users who have ever logged in to the server
 
 **Be careful with this placeholder, it can be quite heavy depending on the number of registered players**
 
-`<server_tps_1>`
+### `<server_tps_1>`
 
 Shows you the ticks per second of the server 1 minute ago
 
-`<server_tps_5>`
+### `<server_tps_5>`
 
 Shows you the ticks per second of the server 5 minutes ago
 
-`<server_tps_15>`
+### `<server_tps_15>`
 
 Shows you the ticks per second of the server 15 minutes ago
 
-`<server_mspt>`
+### `<server_mspt>`
 
 Shows you the delay in milliseconds elapsed per current tick
 
-`<server_has_whitelist>`
+### `<server_has_whitelist>`
 
 Returns true if the server has whitelist, otherwise false
 
-`<server_total_chunks>`
+### `<server_total_chunks>`
 
 Returns the total number of chunks loaded
 
-`<server_total_entities>`
+### `<server_total_entities>`
 
 Returns the total number of loaded entities
 
-`<server_datapack_list>`
+### `<server_datapack_list>`
 
 Returns the list of enabled datapacks
 
-`<server_datapack_count>`
+### `<server_datapack_count>`
 
 Returns the number of enabled datapacks
 
 
-### Proxy Expansion
+## Proxy Expansion
 
-`<proxy_online_players:(server)>`
+### `<proxy_online_players:(server)>`
 
 Returns the number of connected users.
 Optionally accepts a server value to show the number of connected users on that server
 
-`<proxy_server_count>`
+### `<proxy_server_count>`
 
 Returns the number of registered servers
 
-`<proxy_is_player_online:[player]>`
+### `<proxy_is_player_online:[player]>`
 
 Returns true if the player is connected, otherwise false
 
-`<proxy_version>`
+### `<proxy_version>`
 
 Return version of Velocity
 
-## External
+# External
 
-### [Player](https://github.com/4drian3d/Player-Expansion)
+## [Player](https://github.com/4drian3d/Player-Expansion)
 
 *This expansion does not require any plugin to work.*
 
-#### Velocity
+### Velocity
 
-`<player_name>`
+#### `<player_name>`
 
-`<player_client>`
+#### `<player_client>`
 
-`<player_ping>`
+### `<player_ping>`
 
-`<player_locale>`
+#### `<player_locale>`
 
-`<player_current_server>`
+#### `<player_current_server>`
 
-`<player_mods>`
+#### `<player_mods>`
 
-`<player_tab_header>`
+#### `<player_tab_header>`
 
-`<player_tab_footer>`
-#### Paper
+#### `<player_tab_footer>`
+### Paper
 
-`<player_name>`
+#### `<player_name>`
 
-`<player_displayname>`
+#### `<player_displayname>`
 
-`<player_ping>`
+#### `<player_ping>`
 
-`<player_client>`
+#### `<player_client>`
 
-`<player_world>`
+#### `<player_world>`
 
-`<player_team>`
+#### `<player_team>`
 
-`<player_tab_header>`
+#### `<player_tab_header>`
 
-`<player_tab_footer>`
+#### `<player_tab_footer>`
 
-### [Expresions](https://github.com/Sliman4/Expressions-Expansion)
+## [Expresions](https://github.com/Sliman4/Expressions-Expansion)
 
 *This expansion does not require any plugin to work.*
 
 Check all available placeholders of this expansion [here](https://github.com/Sliman4/Expressions-Expansion#expressions-expansion)
 
-### [LuckPerms](https://github.com/4drian3d/LuckPerms-Expansion)
+## [LuckPerms](https://luckperms.net/)
+
+[Expansion Download Link](https://github.com/4drian3d/LuckPerms-Expansion)
+
 **Platform independient**
 
-`<luckperms_prefix>`
+#### `<luckperms_prefix>`
 
-`<luckperms_suffix>`
+#### `<luckperms_suffix>`
 
-`<luckperms_has_permission>`
+#### `<luckperms_has_permission>`
 
-`<luckperms_check_permission>`
+#### `<luckperms_check_permission>`
 
-`<luckperms_in_group>`
+#### `<luckperms_in_group>`
 
-`<luckperms_inherited_groups>`
+#### `<luckperms_inherited_groups>`
 
-`<luckperms_primary_group_name>`
+#### `<luckperms_primary_group_name>`
 
-`<luckperms_inherits_group>`
+#### `<luckperms_inherits_group>`
 
 
-### [ChatRegulator](https://github.com/4drian3d/ChatRegulator)
+## [ChatRegulator](https://github.com/4drian3d/ChatRegulator)
 **Expansion integrated**
 
 **Only Velocity**
 
-`<chatregulator_infractions_count:[infraction type]>`
+#### `<chatregulator_infractions_count:[infraction type]>`
 
-`<chatregulator_pre_last_command>`
+#### `<chatregulator_pre_last_command>`
 
-`<chatregulator_last_command>`
+#### `<chatregulator_last_command>`
 
-`<chatregulator_pre_last_message>`
+#### `<chatregulator_pre_last_message>`
 
-`<chatregulator_last_message>`
+#### `<chatregulator_last_message>`
 
-### [AuthmeVelocity](https://github.com/4drian3d/AuthmeVelocity)
+## [AuthmeVelocity](https://github.com/4drian3d/AuthmeVelocity)
 **Expansion integrated**
 
 **Platform independient**
 
-`<authme_is_logged>`
+#### `<authme_is_logged>`
 
-`<authme_is_player_logger:[player name]>`
+#### `<authme_is_player_logger:[player name]>`
 
-### [ClientCatcher](https://modrinth.com/plugin/clientcatcher)
+## [ClientCatcher](https://modrinth.com/plugin/clientcatcher)
 
 **Expansion integrated**
 
-`<clientcatcher_client>`
+#### `<clientcatcher_client>`
 
-`<clientcatcher_mods>`
+#### `<clientcatcher_mods>`
 
-`<clientcatcher_player_client:(player name)>`
+#### `<clientcatcher_player_client:(player name)>`
 
-`<clientcatcher_player_mods:(player name)>`
+#### `<clientcatcher_player_mods:(player name)>`
