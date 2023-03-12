@@ -9,7 +9,7 @@
   * [ChatRegulator](https://github.com/MiniPlaceholders/MiniPlaceholders/wiki/Placeholders#chatregulator)
   * [AuthMeVelocity](https://github.com/MiniPlaceholders/MiniPlaceholders/wiki/Placeholders#authmevelocity)
   * [ClientCatcher](https://github.com/MiniPlaceholders/MiniPlaceholders/wiki/Placeholders#clientcatcher)
-* [Compatible Plugins]()
+* [Compatible Plugins](https://github.com/MiniPlaceholders/MiniPlaceholders/wiki/Compatible-Plugins)
 * [Commands](https://github.com/4drian3d/MiniPlaceholders/wiki/Commands)
 ## Developers
 * [Getting Started](https://github.com/4drian3d/MiniPlaceholders/wiki/Developer-Getting-Started)
