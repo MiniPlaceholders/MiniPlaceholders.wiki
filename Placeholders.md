@@ -175,3 +175,15 @@ Check all available placeholders of this expansion [here](https://github.com/Sli
 `<authme_is_logged>`
 
 `<authme_is_player_logger:[player name]>`
+
+### [ClientCatcher](https://modrinth.com/plugin/clientcatcher)
+
+**Expansion integrated**
+
+`<clientcatcher_client>`
+
+`<clientcatcher_mods>`
+
+`<clientcatcher_player_client:(player name)>`
+
+`<clientcatcher_player_mods:(player name)>`
