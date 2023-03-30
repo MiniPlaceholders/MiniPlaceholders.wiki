@@ -27,7 +27,7 @@ repositories {
 }
 
 dependencies {
-  compileOnly("io.github.miniplaceholders:miniPlaceholders-api:2.0.0")
+  compileOnly("io.github.miniplaceholders:miniplaceholders-api:2.0.0")
 }
 ```
 
