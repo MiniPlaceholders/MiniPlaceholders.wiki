@@ -45,6 +45,6 @@ repositories {
 }
 
 dependencies {
-  compileOnly("io.github.miniplaceholders:miniPlaceholders-kotlin-ext:2.0.0")
+  compileOnly("io.github.miniplaceholders:miniplaceholders-kotlin-ext:2.0.0")
 }
 ```
