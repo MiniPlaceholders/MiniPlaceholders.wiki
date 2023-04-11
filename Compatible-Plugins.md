@@ -8,3 +8,8 @@ In these plugins you can use MiniPlaceholders placeholders in all your messages
 * ### [Akropolis](https://modrinth.com/plugin/akropolis)
 * ### [VCustomBrand](https://github.com/4drian3d/VCustomBrand)
 * ### [miniannouncer](https://github.com/devblook/miniannouncer/tree/feature/message-handler)
+
+## Libraries with MiniPlaceholders support
+You can use these libraries in combination with the MiniPlaceholders API
+
+* ### [ProtocolSidebar](https://github.com/CatCoderr/ProtocolSidebar)
