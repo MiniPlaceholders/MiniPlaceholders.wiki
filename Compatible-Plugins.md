@@ -5,3 +5,5 @@ In these plugins you can use MiniPlaceholders placeholders in all your messages
 * ### [AuthMeVelocity](https://modrinth.com/plugin/authmevelocity)
 * ### [ChatRegulator](https://modrinth.com/plugin/chatregulator)
 * ### [Velocitab](https://modrinth.com/plugin/velocitab)
+* ### [Akropolis](https://modrinth.com/plugin/akropolis)
+* ### [VCustomBrand]
