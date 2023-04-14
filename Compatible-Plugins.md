@@ -9,6 +9,7 @@ In these plugins you can use MiniPlaceholders placeholders in all your messages
 * ### [VCustomBrand](https://github.com/4drian3d/VCustomBrand)
 * ### [miniannouncer](https://github.com/devblook/miniannouncer/tree/feature/message-handler)
 * ### [VServerInfo](https://github.com/4drian3d/VServerInfo)
+* ### [FancyHolograms](https://github.com/OliverSchlueter/FancyHolograms)
 
 ## Libraries with MiniPlaceholders support
 You can use these libraries in combination with the MiniPlaceholders API
