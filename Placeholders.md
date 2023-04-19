@@ -153,6 +153,10 @@ Check all available placeholders of this expansion [here](https://github.com/Sli
 
 #### `<luckperms_inherits_group>`
 
+## [Spark](https://luckperms.net/)
+
+[Expansion Download and Wiki Link](https://github.com/MiniPlaceholders/Spark-Expansion)
+
 
 ## [ChatRegulator](https://github.com/4drian3d/ChatRegulator)
 **Expansion integrated**
