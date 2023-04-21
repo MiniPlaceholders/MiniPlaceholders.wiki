@@ -1,6 +1,6 @@
-MiniPlaceholders is a plugin that allows you to register global placeholders based on Adventure Components to be used in other plugin instances.
+MiniPlaceholders is a plugin that allows you to register global placeholders based on [Adventure Components](https://docs.advntr.dev/text.html) to be used in other plugin instances.
 
-Requires Paper 1.19.3 and higher, and Velocity 3.1.2 and higher
+Requires [Paper](https://papermc.io/software/paper) 1.19.3 and higher, [Velocity](https://papermc.io/software/velocity) 3.1.2 and higher, or [Krypton](https://github.com/KryptonMC/Krypton)
 
 To continue, you first need knowledge of [MiniMessage](https://docs.adventure.kyori.net/minimessage/index.html)
 
