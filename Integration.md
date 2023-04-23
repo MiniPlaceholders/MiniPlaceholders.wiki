@@ -45,7 +45,7 @@ Expansion expansion = Expansion.builder("internal")
     })
     .build();
 
-Component parsed = MiniMessage.miniMessage().deserialize("Sum of several numbers: <internal_sum:1:2:3:4:10:50>");
+Component parsed = MiniMessage.miniMessage().deserialize("Sum of several numbers: <internal_sum:1:2:3:4:10:50>", expansion.globalPlaceholders());
 
 assert PlainTextComponentSerializer.plainText().serialize(parsed).equals("Sum of several numbers: 70");
 
