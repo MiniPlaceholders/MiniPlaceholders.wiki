@@ -17,4 +17,5 @@
 * [Getting Started](https://github.com/4drian3d/MiniPlaceholders/wiki/Developer-Getting-Started)
 * [Expansion Creation](https://github.com/4drian3d/MiniPlaceholders/wiki/Expansion-Creation)
 * [Integration in your Plugin/Mod](https://github.com/4drian3d/MiniPlaceholders/wiki/Integration)
+* [Fabric Developer Guide](https://github.com/MiniPlaceholders/MiniPlaceholders/wiki/Developer-Fabric-Setup)
 * [Templates](https://github.com/4drian3d/MiniPlaceholders/wiki/Example-Usage)
