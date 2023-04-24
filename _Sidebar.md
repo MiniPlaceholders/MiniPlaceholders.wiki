@@ -11,10 +11,10 @@
   * [ClientCatcher](https://github.com/MiniPlaceholders/MiniPlaceholders/wiki/Placeholders#clientcatcher)
   * [Spark](https://github.com/MiniPlaceholders/Spark-Expansion)
   * [PlaceholderAPI](https://github.com/MiniPlaceholders/PlaceholderAPI-Expansion)
-* [Compatible Plugins](https://github.com/MiniPlaceholders/MiniPlaceholders/wiki/Compatible-Plugins)
+* [Compatible Projects](https://github.com/MiniPlaceholders/MiniPlaceholders/wiki/Compatible-Projects)
 * [Commands](https://github.com/4drian3d/MiniPlaceholders/wiki/Commands)
 ## Developers
 * [Getting Started](https://github.com/4drian3d/MiniPlaceholders/wiki/Developer-Getting-Started)
 * [Expansion Creation](https://github.com/4drian3d/MiniPlaceholders/wiki/Expansion-Creation)
-* [Integration in your Plugin](https://github.com/4drian3d/MiniPlaceholders/wiki/Integration)
+* [Integration in your Plugin/Mod](https://github.com/4drian3d/MiniPlaceholders/wiki/Integration)
 * [Templates](https://github.com/4drian3d/MiniPlaceholders/wiki/Example-Usage)
