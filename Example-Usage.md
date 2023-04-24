@@ -52,7 +52,7 @@ public final class ExampleExpansion extends JavaPlugin {
 # Velocity
 
 ```JAVA
-package miniplaceholders.velocity.exampleexpansion;
+package io.github.miniplaceholders.velocity.exampleexpansion;
 
 import com.google.inject.Inject;
 
@@ -68,7 +68,7 @@ import org.slf4j.Logger;
 import net.kyori.adventure.text.Component;
 import net.kyori.adventure.text.minimessage.tag.Tag;
 
-import me.dreamerzero.miniplaceholders.api.Expansion;
+import io.github.miniplaceholders.api.Expansion;
 
 @Plugin(
     name = "ExampleExpansion",
@@ -88,7 +88,7 @@ public final class ExampleExpansion {
 
     @Subscribe
     public void onProxyInitialization(ProxyInitializeEvent event) {
-        Expansion expansion =Expansion.builder("velocity_example")
+        Expansion expansion = Expansion.builder("velocity_example")
             // This will filter that the only audience that can be received must be an instance of a Player
             .filter(Player.class)
             // Registers a placeholder that does not require any audience for it to return a value
@@ -119,4 +119,26 @@ public final class ExampleExpansion {
     }
 }
 
+```
+
+# Fabric
+
+```java
+package io.github.miniplaceholders.fabric.exampleexpansion;
+
+import net.fabricmc.api.ModInitializer;
+import org.slf4j.Logger;
+import org.slf4j.LoggerFactory;
+
+//TODO
+public class FabricMod implements ModInitializer {
+    public static final Logger LOGGER = LoggerFactory.getLogger("fabric-expansion");
+
+    @Override
+    public void onInitialize() {
+       final Expansion expansion = Expansion.builder("fabric-example")
+             .build();
+       expansion.register();
+    }
+}
 ```
