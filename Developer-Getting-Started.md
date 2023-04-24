@@ -38,7 +38,7 @@ dependencies {
 
 Kotlin Extra is an API submodule that makes it easy to develop Expansions in Kotlin environments.
 
-It can only be used in environments that provide kotlin-stdlib, such as Krypton, or with plugins that provide it, such as [MCKotlin](https://modrinth.com/plugin/mckotlin)
+It can only be used in environments that provide kotlin-stdlib, such as Krypton, Fabric with [Fabric Language Kotlin](https://modrinth.com/mod/fabric-language-kotlin), or with plugins that provide it, such as [MCKotlin](https://modrinth.com/plugin/mckotlin)
 
 #### Gradle
 ```kotlin
