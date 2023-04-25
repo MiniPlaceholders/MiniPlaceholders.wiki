@@ -1,4 +1,4 @@
-MiniPlaceholders is a plugin that allows you to register global placeholders based on [Adventure Components](https://docs.advntr.dev/text.html) to be used in other plugin instances.
+MiniPlaceholders is a plugin and mod that allows you to register global placeholders based on [Adventure Components](https://docs.advntr.dev/text.html) to be used in other plugin/mods instances.
 
 Requires [Paper](https://papermc.io/software/paper) 1.19.3 and higher, [Velocity](https://papermc.io/software/velocity) 3.1.2 and higher, [Fabric](https://fabricmc.net/) 1.19.4 or [Krypton](https://github.com/KryptonMC/Krypton).
 
@@ -8,7 +8,7 @@ To use MiniPlaceholders API, you need Java 17 at least
 
 **Remember not to shade or relocate MiniMessage, as the platforms on which MiniPlaceholders run already have MiniMessage built in**
 
-**If you want to use the MiniPlaceholders API in a Fabric mod by either registering Expansions or getting placeholders from other plugins, check out the Developer Fabric Setup guide**
+**If you want to use the MiniPlaceholders API in a Fabric mod by either registering Expansions or getting placeholders from other mods, check out the Developer Fabric Setup guide**
 
 ## API Module ![](https://img.shields.io/maven-central/v/io.github.miniplaceholders/miniplaceholders-api?style=flat-square)
 **[Javadocs](https://javadoc.io/doc/io.github.miniplaceholders/miniplaceholders-api)** 
