@@ -11,7 +11,7 @@ In these plugins you can use MiniPlaceholders placeholders in all your messages
 * ### [VServerInfo](https://modrinth.com/plugin/vserverinfo)
 * ### [FancyHolograms](https://github.com/OliverSchlueter/FancyHolograms)
 * ### [CarbonChat](https://github.com/Hexaoxide/Carbon)
-* ### [BetterGUI](https://modrinth.com/plugin/bettergui) with its [Paper Expansion](https://bettergui-mc.github.io/Docs/addon/paper-spec/)
+* ### [BetterGUI](https://modrinth.com/plugin/bettergui) with its [Paper Addon](https://bettergui-mc.github.io/Docs/addon/paper-spec/)
 
 ## Libraries with MiniPlaceholders support
 You can use these libraries in combination with the MiniPlaceholders API
