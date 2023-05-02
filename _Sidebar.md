@@ -11,6 +11,7 @@
   * [ClientCatcher](https://github.com/MiniPlaceholders/MiniPlaceholders/wiki/Placeholders#clientcatcher)
   * [Spark](https://github.com/MiniPlaceholders/Spark-Expansion)
   * [PlaceholderAPI](https://github.com/MiniPlaceholders/PlaceholderAPI-Expansion)
+  * [Creative-Faces](https://github.com/MiniPlaceholders/MiniPlaceholders/wiki/Placeholders#creative-faces)
 * [Compatible Projects](https://github.com/MiniPlaceholders/MiniPlaceholders/wiki/Projects-using-MiniPlaceholder-API)
 * [Commands](https://github.com/4drian3d/MiniPlaceholders/wiki/Commands)
 ## Developers
