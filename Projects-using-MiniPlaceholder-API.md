@@ -6,11 +6,12 @@ In these plugins you can use MiniPlaceholders placeholders in all your messages
 * ### [ChatRegulator](https://modrinth.com/plugin/chatregulator)
 * ### [Velocitab](https://modrinth.com/plugin/velocitab)
 * ### [Akropolis](https://modrinth.com/plugin/akropolis)
-* ### [VCustomBrand](https://github.com/4drian3d/VCustomBrand)
+* ### [VCustomBrand](https://modrinth.com/plugin/vcustombrand)
 * ### [miniannouncer](https://github.com/devblook/miniannouncer/tree/feature/message-handler)
-* ### [VServerInfo](https://github.com/4drian3d/VServerInfo)
+* ### [VServerInfo](https://modrinth.com/plugin/vserverinfo)
 * ### [FancyHolograms](https://github.com/OliverSchlueter/FancyHolograms)
 * ### [CarbonChat](https://github.com/Hexaoxide/Carbon)
+* ### [BetterGUI](https://modrinth.com/plugin/bettergui) with its [Paper Expansion](https://bettergui-mc.github.io/Docs/addon/paper-spec/)
 
 ## Libraries with MiniPlaceholders support
 You can use these libraries in combination with the MiniPlaceholders API
