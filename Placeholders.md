@@ -197,3 +197,9 @@ Check all available placeholders of this expansion [here](https://github.com/Sli
 ```
 - <faces_player>
 ```
+
+## [unemojis](https://modrinth.com/plugin/unemojis)
+
+```
+- <unemoji_emoji:[id]>
+```
