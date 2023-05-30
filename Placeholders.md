@@ -203,3 +203,14 @@ Check all available placeholders of this expansion [here](https://github.com/Sli
 ```
 - <unemoji_emoji:[id]>
 ```
+
+## [ViaVersion](https://viaversion.com)
+
+[Expansion Download and Wiki Link](https://modrinth.com/plugin/miniplaceholders-viaversion-expansion)
+
+```
+- <viaversion_player_protocol_version>
+
+- <viaversion_player_protocol_id>
+```
+
