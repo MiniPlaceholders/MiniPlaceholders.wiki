@@ -14,6 +14,7 @@ In these plugins you can use MiniPlaceholders placeholders in all your messages
 * ### [BetterGUI](https://modrinth.com/plugin/bettergui) with its [Paper Addon](https://bettergui-mc.github.io/Docs/addon/paper-spec/)
 * ### [ChatBeautifier](https://polymart.org/resource/chatbeautifier.3900)
 * ### [VLobby](https://github.com/4drian3d/VLobby)
+* ### [PAPISigns](https://github.com/ArcanePlugins/PAPISigns)
 
 ## Libraries with MiniPlaceholders support
 You can use these libraries in combination with the MiniPlaceholders API
