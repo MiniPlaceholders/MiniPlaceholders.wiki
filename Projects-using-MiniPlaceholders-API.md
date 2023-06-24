@@ -16,6 +16,9 @@ In these plugins you can use MiniPlaceholders placeholders in all your messages
 * ### [VLobby](https://github.com/4drian3d/VLobby)
 * ### [PAPISigns](https://github.com/ArcanePlugins/PAPISigns)
 * ### [GeoSense](https://hangar.papermc.io/powercas_gamer/Geosense)
+* ### [NoPluginsCommand](https://github.com/SimplyVanilla/NoPluginsCommand)
+* ### [SimplyRank](https://github.com/SimplyVanilla/SimplyRank)
+* ### [FairyChat](https://modrinth.com/plugin/fairychat)
 
 ## Libraries with MiniPlaceholders support
 You can use these libraries in combination with the MiniPlaceholders API
