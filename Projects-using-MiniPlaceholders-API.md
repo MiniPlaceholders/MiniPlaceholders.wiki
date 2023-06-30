@@ -19,6 +19,7 @@ In these plugins you can use MiniPlaceholders placeholders in all your messages
 * ### [NoPluginsCommand](https://github.com/SimplyVanilla/NoPluginsCommand)
 * ### [SimplyRank](https://github.com/SimplyVanilla/SimplyRank)
 * ### [FairyChat](https://modrinth.com/plugin/fairychat)
+* ### [BetterBoard](https://www.spigotmc.org/resources/betterboard.96393/)
 
 ## Libraries with MiniPlaceholders support
 You can use these libraries in combination with the MiniPlaceholders API
