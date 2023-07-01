@@ -14,6 +14,7 @@
   * [Creative-Faces](https://github.com/MiniPlaceholders/MiniPlaceholders/wiki/Placeholders#creative-faces)
   * [unemojis](https://github.com/MiniPlaceholders/MiniPlaceholders/wiki/Placeholders#unemojis)
   * [ViaVersion](https://modrinth.com/plugin/miniplaceholders-viaversion-expansion)
+  * [EpicGuard](https://modrinth.com/plugin/epicguard)
 * [Compatible Projects](https://github.com/MiniPlaceholders/MiniPlaceholders/wiki/Projects-using-MiniPlaceholders-API)
 * [Commands](https://github.com/4drian3d/MiniPlaceholders/wiki/Commands)
 ## Developers
