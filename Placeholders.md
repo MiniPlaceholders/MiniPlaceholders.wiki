@@ -214,3 +214,9 @@ Check all available placeholders of this expansion [here](https://github.com/Sli
 - <viaversion_player_protocol_id>
 ```
 
+## [EpicGuard](https://modrinth.com/plugin/epicguard)
+
+```
+- <epicguard_attack_status>
+- <epicguard_connections_per_second>
+```
