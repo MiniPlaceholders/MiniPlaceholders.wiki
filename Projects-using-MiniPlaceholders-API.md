@@ -21,6 +21,8 @@ In these plugins you can use MiniPlaceholders placeholders in all your messages
 * ### [FairyChat](https://modrinth.com/plugin/fairychat)
 * ### [BetterBoard](https://www.spigotmc.org/resources/betterboard.96393/)
 * ### [MiniCommands](https://github.com/BlockhostOfficial/MiniCommands)
+* ### [message](https://hangar.papermc.io/OskarsMC-Plugins/message)
+* ### [Treasury](https://github.com/ArcanePlugins/Treasury/pull/277)
 
 ## Libraries with MiniPlaceholders support
 You can use these libraries in combination with the MiniPlaceholders API
