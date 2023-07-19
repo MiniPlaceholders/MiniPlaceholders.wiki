@@ -220,3 +220,13 @@ Check all available placeholders of this expansion [here](https://github.com/Sli
 - <epicguard_attack_status>
 - <epicguard_connections_per_second>
 ```
+
+## [Bending](https://modrinth.com/plugin/bending)
+
+```
+- <bending_elements>
+- <bending_element>
+- <bending_display_name>
+- <bending_selected_ability>
+- <bending_ability_info>
+```
