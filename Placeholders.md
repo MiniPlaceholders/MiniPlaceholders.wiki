@@ -230,3 +230,7 @@ Check all available placeholders of this expansion [here](https://github.com/Sli
 - <bending_selected_ability>
 - <bending_ability_info>
 ```
+
+## [Vault](https://www.spigotmc.org/resources/vault.34315/)
+
+[Expansion Download and Wiki Link](https://modrinth.com/plugin/miniplaceholders-vault-expansion)
