@@ -18,6 +18,8 @@
   * [Treasury](https://github.com/ArcanePlugins/Treasury/pull/277)
   * [Bending](https://github.com/MiniPlaceholders/MiniPlaceholders/wiki/Placeholders#bending)
   * [Vault](https://modrinth.com/plugin/miniplaceholders-vault-expansion)
+  * [ItemDisplay](https://modrinth.com/plugin/miniplaceholders-itemdisplay-expansion)
+  * [Insights](https://modrinth.com/plugin/miniplaceholders-insights-expansion)
 * [Compatible Projects](https://github.com/MiniPlaceholders/MiniPlaceholders/wiki/Projects-using-MiniPlaceholders-API)
 * [Commands](https://github.com/4drian3d/MiniPlaceholders/wiki/Commands)
 ## Developers
