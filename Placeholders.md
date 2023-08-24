@@ -234,3 +234,17 @@ Check all available placeholders of this expansion [here](https://github.com/Sli
 ## [Vault](https://www.spigotmc.org/resources/vault.34315/)
 
 [Expansion Download and Wiki Link](https://modrinth.com/plugin/miniplaceholders-vault-expansion)
+
+## [ItemDisplay](https://modrinth.com/plugin/miniplaceholders-itemdisplay-expansion) 
+
+```
+<item_display_main_hand:(name)>
+Displays the item that the player has in the main hand in chat.
+
+<item_display_off_hand:(name)>
+Displays the item that the player has in the off hand in chat.
+```
+
+## [Insights](https://modrinth.com/plugin/insights)
+
+[Expansion Download and Wiki Link](https://modrinth.com/plugin/miniplaceholders-insights-expansion)
