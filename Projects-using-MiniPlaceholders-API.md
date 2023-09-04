@@ -25,7 +25,7 @@ In these plugins you can use MiniPlaceholders placeholders in all your messages
 * ### [Treasury](https://github.com/ArcanePlugins/Treasury/)
 * ### [ClientCatcher](https://modrinth.com/plugin/clientcatcher)
 * ### [VelocityCarbonDiscord](https://github.com/Jarva/VelocityCarbonDiscord)
-* ### TumiTranslator
+* ### [TumiTranslator](https://builtbybit.com/resources/tumitranslator.30581/)
 * ### [ChatLab](https://modrinth.com/plugin/chatlab)
 
 ## Libraries with MiniPlaceholders support
