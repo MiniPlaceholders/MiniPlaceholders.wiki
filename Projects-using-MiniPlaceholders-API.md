@@ -28,6 +28,7 @@ In these plugins you can use MiniPlaceholders placeholders in all your messages
 * ### [TumiTranslator](https://builtbybit.com/resources/tumitranslator.30581/)
 * ### [ChatLab](https://modrinth.com/plugin/chatlab)
 * ### [TDeathMessages](https://github.com/Saturn745/TDeathMessages)
+* ### [LuaLink](https://modrinth.com/plugin/lualink) with its [MiniPlaceholders Addon](https://github.com/LuaLink/LuaLink-MiniPlaceholders)
 
 ## Libraries with MiniPlaceholders support
 You can use these libraries in combination with the MiniPlaceholders API
