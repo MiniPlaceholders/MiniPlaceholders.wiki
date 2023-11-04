@@ -248,3 +248,11 @@ Displays the item that the player has in the off hand in chat.
 ## [Insights](https://modrinth.com/plugin/insights)
 
 [Expansion Download and Wiki Link](https://modrinth.com/plugin/miniplaceholders-insights-expansion)
+
+## [tags](https://hangar.papermc.io/broccoli/tags)
+
+```
+<tags_current>
+
+Displays the current player tag
+```
