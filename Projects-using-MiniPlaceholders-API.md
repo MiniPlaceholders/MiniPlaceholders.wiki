@@ -1,5 +1,5 @@
-## List of Plugins supporting MiniPlaceholders
-In these plugins you can use MiniPlaceholders placeholders in all your messages
+## List of Projects supporting MiniPlaceholders
+In these plugins/mods you can use MiniPlaceholders placeholders in all your messages
 
 * ### [KickRedirect](https://modrinth.com/plugin/kickredirect)
 * ### [AuthMeVelocity](https://modrinth.com/plugin/authmevelocity)
