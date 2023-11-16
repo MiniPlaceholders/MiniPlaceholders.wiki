@@ -42,6 +42,7 @@
   - Spark
 - T
   - tags
+  - Treasury
 - U
   - unemojis
 - V
@@ -378,3 +379,9 @@ Displays the current player tag
 [Expansion Download](https://modrinth.com/mod/cobblemonplaceholders)
 
 [Wiki](https://github.com/PokeSkies/CobblemonPlaceholders/wiki/Placeholders)
+
+## Treasury
+
+[Treasury Download](https://hangar.papermc.io/ArcanePlugins/Treasury)
+
+[Wiki](https://github.com/ArcanePlugins/Treasury/wiki/Treasury-Placeholders)
