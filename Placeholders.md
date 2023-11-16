@@ -10,7 +10,7 @@
 - B
   - Bending
 - C
-  - ChatrRegulator
+  - ChatRegulator
   - ClientCatcher
   - creative-faces
   - Cobblemon
