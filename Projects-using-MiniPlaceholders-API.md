@@ -29,6 +29,9 @@ In these plugins you can use MiniPlaceholders placeholders in all your messages
 * ### [ChatLab](https://modrinth.com/plugin/chatlab)
 * ### [TDeathMessages](https://github.com/Saturn745/TDeathMessages)
 * ### [LuaLink](https://modrinth.com/plugin/lualink) with its [MiniPlaceholders Addon](https://github.com/LuaLink/LuaLink-MiniPlaceholders)
+* ### [SkiesAnnouncements](https://modrinth.com/mod/skiesannouncements)
+* ### [SkiesGuis](https://modrinth.com/mod/skiesguis)
+* ### [SkiesKits](https://modrinth.com/mod/skieskits)
 
 ## Libraries with MiniPlaceholders support
 You can use these libraries in combination with the MiniPlaceholders API
