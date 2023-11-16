@@ -19,6 +19,7 @@
   - EpicGuard
   - Expressions
 - F
+  - Floodgate
 - G
 - H
 - I
@@ -385,3 +386,11 @@ Displays the current player tag
 [Treasury Download](https://hangar.papermc.io/ArcanePlugins/Treasury)
 
 [Wiki](https://github.com/ArcanePlugins/Treasury/wiki/Treasury-Placeholders)
+
+## Floodgate
+
+[Floodgate Download](https://geysermc.org/download)
+
+[Expansion Download](https://modrinth.com/plugin/miniplaceholders-floodgate-expansion)
+
+[Wiki](https://modrinth.com/plugin/miniplaceholders-floodgate-expansion)
