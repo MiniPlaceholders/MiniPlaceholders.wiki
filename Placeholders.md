@@ -26,6 +26,7 @@
   - ItemDisplay
   - Insights
 - J
+  - JoinProtection
 - K
 - L
   - LuckPerms
@@ -394,3 +395,9 @@ Displays the current player tag
 [Expansion Download](https://modrinth.com/plugin/miniplaceholders-floodgate-expansion)
 
 [Wiki](https://modrinth.com/plugin/miniplaceholders-floodgate-expansion)
+
+## JoinProtection
+
+[JoinProtection Download](https://modrinth.com/plugin/joinprotection)
+
+[Wiki](https://modrinth.com/plugin/joinprotection)
