@@ -25,6 +25,7 @@
 - I
   - ItemDisplay
   - Insights
+  - ImpactorPlaceholders
 - J
   - JoinProtection
 - K
@@ -401,3 +402,9 @@ Displays the current player tag
 [JoinProtection Download](https://modrinth.com/plugin/joinprotection)
 
 [Wiki](https://modrinth.com/plugin/joinprotection)
+
+## ImpactorPlaceholders
+
+[ImpactorPlaceholders Download](https://github.com/PokeSkies/ImpactorPlaceholders)
+
+[Wiki](https://github.com/PokeSkies/ImpactorPlaceholders)
