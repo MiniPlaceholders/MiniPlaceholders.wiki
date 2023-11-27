@@ -33,6 +33,7 @@ In these plugins/mods you can use MiniPlaceholders placeholders in all your mess
 * ### [SkiesGuis](https://modrinth.com/mod/skiesguis)
 * ### [SkiesKits](https://modrinth.com/mod/skieskits)
 * ### [JoinProtection](https://modrinth.com/plugin/joinprotection)
+* ### [Leaf](https://modrinth.com/plugin/leaf)
 
 ## Libraries with MiniPlaceholders support
 You can use these libraries in combination with the MiniPlaceholders API
