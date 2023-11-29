@@ -34,6 +34,7 @@ In these plugins/mods you can use MiniPlaceholders placeholders in all your mess
 * ### [SkiesKits](https://modrinth.com/mod/skieskits)
 * ### [JoinProtection](https://modrinth.com/plugin/joinprotection)
 * ### [Leaf](https://modrinth.com/plugin/leaf)
+* ### [PistonChat](https://github.com/AlexProgrammerDE/PistonChat)
 
 ## Libraries with MiniPlaceholders support
 You can use these libraries in combination with the MiniPlaceholders API
