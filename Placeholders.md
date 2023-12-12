@@ -10,6 +10,7 @@
 - B
   - Bending
 - C
+  - Carbon
   - ChatRegulator
   - ClientCatcher
   - creative-faces
@@ -415,3 +416,14 @@ Displays the current player tag
 [Noble Whitelist Download](https://modrinth.com/plugin/noble-whitelist)
 
 [Wiki](https://github.com/NobelD/NobleWhitelist/wiki/NWLPlaceholders#placeholders)
+
+## Carbon
+
+[Carbon Download](https://modrinth.com/plugin/carbon)
+
+```
+<carbonchat_party>
+<carbonchat_nickname>
+<carbonchat_displayname>
+<carbonchat_channelname>
+```
