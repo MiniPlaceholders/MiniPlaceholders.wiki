@@ -408,3 +408,9 @@ Displays the current player tag
 [ImpactorPlaceholders Download](https://github.com/PokeSkies/ImpactorPlaceholders)
 
 [Wiki](https://github.com/PokeSkies/ImpactorPlaceholders)
+
+## Noble Whitelist
+
+[Noble Whitelist Download](https://modrinth.com/plugin/noble-whitelist)
+
+[Wiki](https://github.com/NobelD/NobleWhitelist/wiki/NWLPlaceholders#placeholders)
