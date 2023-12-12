@@ -33,6 +33,7 @@
   - LuckPerms
 - M
 - N
+  - Noble Whitelist
 - O
 - P
   - PlaceholderAPI
