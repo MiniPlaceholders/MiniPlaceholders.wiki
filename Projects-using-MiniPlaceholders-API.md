@@ -37,6 +37,7 @@ In these plugins/mods you can use MiniPlaceholders placeholders in all your mess
 * ### [PistonChat](https://github.com/AlexProgrammerDE/PistonChat)
 * ### [UltimateJQMessages](https://polymart.org/resource/ultimatejqmessages.4815)
 * ### [ProxyChat](https://modrinth.com/plugin/proxychat)
+* ### [VelocityInventory](https://github.com/smuddgge/VelocityInventory)
 
 ## Libraries with MiniPlaceholders support
 You can use these libraries in combination with the MiniPlaceholders API
