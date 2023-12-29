@@ -59,6 +59,265 @@
 - Y
 - Z
 
+## AuthmeVelocity
+
+[AuthMeVelocity Download](https://modrinth.com/plugin/authmevelocity)
+
+[Wiki](https://github.com/4drian3d/AuthmeVelocity)
+
+```
+- <authme_is_logged>
+
+- <authme_is_player_logger:[player name]>
+```
+
+## Bending
+
+[Bending Download](https://modrinth.com/plugin/bending)
+
+[Wiki](https://github.com/PrimordialMoros/Bending/wiki/Placeholders)
+
+```
+- <bending_elements>
+- <bending_element>
+- <bending_display_name>
+- <bending_selected_ability>
+- <bending_ability_info>
+```
+
+## Carbon
+
+[Carbon Download](https://modrinth.com/plugin/carbon)
+
+```
+<carbonchat_party>
+<carbonchat_nickname>
+<carbonchat_displayname>
+<carbonchat_channelname>
+```
+
+## ChatRegulator
+
+[ChatRegulator Download](https://modrinth.com/plugin/chatregulator)
+
+[Wiki](https://github.com/4drian3d/ChatRegulator)
+
+```
+- <chatregulator_infractions_count:[infraction type]>
+```
+
+## Chunky
+
+[Chunky Download](https://modrinth.com/plugin/chunky)
+
+[Expansion Download](https://modrinth.com/plugin/miniplaceholders-chunky-expansion)
+
+[Wiki](https://modrinth.com/plugin/miniplaceholders-chunky-expansion)
+
+## ClientCatcher
+
+[ClientCatcher Download](https://modrinth.com/plugin/clientcatcher)
+
+[Wiki](https://modrinth.com/plugin/clientcatcher)
+
+```
+- <clientcatcher_client>
+
+- <clientcatcher_mods>
+
+- <clientcatcher_player_client:[player name]>
+
+- <clientcatcher_player_mods:[player name]>
+```
+
+## Creative-faces
+
+[Creative-Faces Download](https://modrinth.com/plugin/creative-faces)
+
+[Wiki](https://modrinth.com/plugin/creative-faces)
+
+```
+- <faces_player>
+```
+
+## [Cobblemon](https://modrinth.com/mod/cobblemon)
+
+[Cobblemon Download](https://modrinth.com/mod/cobblemon)
+
+[Expansion Download](https://modrinth.com/mod/cobblemonplaceholders)
+
+[Wiki](https://github.com/PokeSkies/CobblemonPlaceholders/wiki/Placeholders)
+
+## EpicGuard
+
+[EpicGuard Download](https://modrinth.com/plugin/epicguard)
+
+[Wiki](https://modrinth.com/plugin/epicguard)
+
+## Expresions
+
+[Expansion Download](https://modrinth.com/plugin/expressions-expansion)
+
+[Wiki](https://github.com/Sliman4/Expressions-Expansion#expressions-expansion)
+
+```
+- <epicguard_attack_status>
+- <epicguard_connections_per_second>
+```
+
+## Floodgate
+
+[Floodgate Download](https://geysermc.org/download)
+
+[Expansion Download](https://modrinth.com/plugin/miniplaceholders-floodgate-expansion)
+
+[Wiki](https://modrinth.com/plugin/miniplaceholders-floodgate-expansion)
+
+## ItemDisplay
+
+[Expansion Download](https://modrinth.com/plugin/miniplaceholders-itemdisplay-expansion)
+
+[Wiki](https://modrinth.com/plugin/miniplaceholders-itemdisplay-expansion)
+
+```
+<item_display_main_hand:(name)>
+Displays the item that the player has in the main hand in chat.
+
+<item_display_off_hand:(name)>
+Displays the item that the player has in the off hand in chat.
+```
+
+## Insights
+
+[Insights Download](https://modrinth.com/plugin/insights)
+
+[Expansion Download](https://modrinth.com/plugin/miniplaceholders-insights-expansion)
+
+[Wiki](https://modrinth.com/plugin/miniplaceholders-insights-expansion)
+
+## ImpactorPlaceholders
+
+[ImpactorPlaceholders Download](https://github.com/PokeSkies/ImpactorPlaceholders)
+
+[Wiki](https://github.com/PokeSkies/ImpactorPlaceholders)
+
+## JoinProtection
+
+[JoinProtection Download](https://modrinth.com/plugin/joinprotection)
+
+[Wiki](https://modrinth.com/plugin/joinprotection)
+
+## LuckPerms
+
+[LuckPerms Download](https://luckperms.net/)
+
+[Expansion Download](https://github.com/4drian3d/LuckPerms-Expansion)
+
+[Wiki](https://github.com/4drian3d/LuckPerms-Expansion)
+
+```
+- <luckperms_prefix>
+
+- <luckperms_suffix>
+
+- <luckperms_has_permission:permission>
+
+- <luckperms_check_permission>
+
+- <luckperms_in_group>
+
+- <luckperms_inherited_groups>
+
+- <luckperms_primary_group_name>
+
+- <luckperms_inherits_group>
+```
+
+## Noble Whitelist
+
+[Noble Whitelist Download](https://modrinth.com/plugin/noble-whitelist)
+
+[Wiki](https://github.com/NobelD/NobleWhitelist/wiki/NWLPlaceholders#placeholders)
+
+## PlaceholderAPI
+
+[Bukkit PlaceholderAPI Download](https://hangar.papermc.io/HelpChat/PlaceholderAPI)
+
+[PAPIProxyBridge Download](https://modrinth.com/plugin/papiproxybridge)
+
+[Expansion Download](https://modrinth.com/plugin/placeholderapi-expansion)
+
+[Wiki](https://github.com/MiniPlaceholders/PlaceholderAPI-Expansion)
+
+## Player
+
+**MiniPlaceholders Built-in expansion**
+
+[Expansion Download](https://github.com/4drian3d/Player-Expansion)
+
+[Wiki](https://github.com/4drian3d/Player-Expansion)
+
+### Velocity
+```
+- <player_name>
+
+- <player_client>
+
+- <player_ping>
+
+- <player_locale>
+
+- <player_current_server>
+
+- <player_mods>
+
+- <player_tab_header>
+
+- <player_tab_footer>
+```
+
+### Paper
+```
+- <player_name>
+
+- <player_displayname>
+
+- <player_ping>
+
+- <player_client>
+
+- <player_world>
+
+- <player_team>
+
+- <player_tab_header>
+
+- <player_tab_footer>
+```
+
+## Proxy Expansion
+
+**MiniPlaceholders Built-in expansion**
+
+```
+- <proxy_online_players:(server)>
+
+Returns the number of connected users.
+Optionally accepts a server value to show the number of connected users on that server
+
+- <proxy_server_count>
+
+Returns the number of registered servers
+
+- <proxy_is_player_online:[player]>
+
+Returns true if the player is connected, otherwise false
+
+- <proxy_version>
+
+Return version of Velocity
+```
+
 ## Server Expansion
 **MiniPlaceholders Built-in expansion**
 
@@ -122,105 +381,6 @@ Returns the list of enabled datapacks
 Returns the number of enabled datapacks
 ```
 
-## Proxy Expansion
-
-**MiniPlaceholders Built-in expansion**
-
-```
-- <proxy_online_players:(server)>
-
-Returns the number of connected users.
-Optionally accepts a server value to show the number of connected users on that server
-
-- <proxy_server_count>
-
-Returns the number of registered servers
-
-- <proxy_is_player_online:[player]>
-
-Returns true if the player is connected, otherwise false
-
-- <proxy_version>
-
-Return version of Velocity
-```
-
-## Player
-
-[Expansion Download](https://github.com/4drian3d/Player-Expansion)
-
-[Wiki](https://github.com/4drian3d/Player-Expansion)
-
-### Velocity
-```
-- <player_name>
-
-- <player_client>
-
-- <player_ping>
-
-- <player_locale>
-
-- <player_current_server>
-
-- <player_mods>
-
-- <player_tab_header>
-
-- <player_tab_footer>
-```
-
-### Paper
-```
-- <player_name>
-
-- <player_displayname>
-
-- <player_ping>
-
-- <player_client>
-
-- <player_world>
-
-- <player_team>
-
-- <player_tab_header>
-
-- <player_tab_footer>
-```
-
-## Expresions
-
-[Expansion Download](https://modrinth.com/plugin/expressions-expansion)
-
-[Wiki](https://github.com/Sliman4/Expressions-Expansion#expressions-expansion)
-
-## LuckPerms
-
-[LuckPerms Download](https://luckperms.net/)
-
-[Expansion Download](https://github.com/4drian3d/LuckPerms-Expansion)
-
-[Wiki](https://github.com/4drian3d/LuckPerms-Expansion)
-
-```
-- <luckperms_prefix>
-
-- <luckperms_suffix>
-
-- <luckperms_has_permission:permission>
-
-- <luckperms_check_permission>
-
-- <luckperms_in_group>
-
-- <luckperms_inherited_groups>
-
-- <luckperms_primary_group_name>
-
-- <luckperms_inherits_group>
-```
-
 ## Spark
 
 [Spark Download](https://spark.lucko.me/)
@@ -229,63 +389,24 @@ Return version of Velocity
 
 [Wiki](https://github.com/MiniPlaceholders/Spark-Expansion)
 
-## PlaceholderAPI
 
-[Bukkit PlaceholderAPI Download](https://hangar.papermc.io/HelpChat/PlaceholderAPI)
+## tags
 
-[PAPIProxyBridge Download](https://modrinth.com/plugin/papiproxybridge)
+[tags Download](https://hangar.papermc.io/broccoli/tags)
 
-[Expansion Download](https://modrinth.com/plugin/placeholderapi-expansion)
-
-[Wiki](https://github.com/MiniPlaceholders/PlaceholderAPI-Expansion)
-
-## ChatRegulator
-
-[ChatRegulator Download](https://modrinth.com/plugin/chatregulator)
-
-[Wiki](https://github.com/4drian3d/ChatRegulator)
+[Wiki](https://hangar.papermc.io/broccoli/tags)
 
 ```
-- <chatregulator_infractions_count:[infraction type]>
+<tags_current>
+
+Displays the current player tag
 ```
 
-## AuthmeVelocity
+## Treasury
 
-[AuthMeVelocity Download](https://modrinth.com/plugin/authmevelocity)
+[Treasury Download](https://hangar.papermc.io/ArcanePlugins/Treasury)
 
-[Wiki](https://github.com/4drian3d/AuthmeVelocity)
-
-```
-- <authme_is_logged>
-
-- <authme_is_player_logger:[player name]>
-```
-
-## ClientCatcher
-
-[ClientCatcher Download](https://modrinth.com/plugin/clientcatcher)
-
-[Wiki](https://modrinth.com/plugin/clientcatcher)
-
-```
-- <clientcatcher_client>
-
-- <clientcatcher_mods>
-
-- <clientcatcher_player_client:[player name]>
-
-- <clientcatcher_player_mods:[player name]>
-```
-
-## Creative-faces
-
-[Creative-Faces Download](https://modrinth.com/plugin/creative-faces)
-
-[Wiki](https://modrinth.com/plugin/creative-faces)
-
-```
-- <faces_player>
-```
+[Wiki](https://github.com/ArcanePlugins/Treasury/wiki/Treasury-Placeholders)
 
 ## [unemojis](https://modrinth.com/plugin/unemojis)
 
@@ -296,6 +417,14 @@ Return version of Velocity
 ```
 - <unemoji_emoji:[id]>
 ```
+
+## Vault
+
+[Vault Download](https://www.spigotmc.org/resources/vault.34315/)
+
+[Expansion Download](https://modrinth.com/plugin/miniplaceholders-vault-expansion)
+
+[Wiki](https://modrinth.com/plugin/miniplaceholders-vault-expansion)
 
 ## ViaVersion
 
@@ -310,131 +439,3 @@ Return version of Velocity
 
 - <viaversion_player_protocol_id>
 ```
-
-## EpicGuard
-
-[EpicGuard Download](https://modrinth.com/plugin/epicguard)
-
-[Wiki](https://modrinth.com/plugin/epicguard)
-
-```
-- <epicguard_attack_status>
-- <epicguard_connections_per_second>
-```
-
-## Bending
-
-[Bending Download](https://modrinth.com/plugin/bending)
-
-[Wiki](https://github.com/PrimordialMoros/Bending/wiki/Placeholders)
-
-```
-- <bending_elements>
-- <bending_element>
-- <bending_display_name>
-- <bending_selected_ability>
-- <bending_ability_info>
-```
-
-## Vault
-
-[Vault Download](https://www.spigotmc.org/resources/vault.34315/)
-
-[Expansion Download](https://modrinth.com/plugin/miniplaceholders-vault-expansion)
-
-[Wiki](https://modrinth.com/plugin/miniplaceholders-vault-expansion)
-
-## ItemDisplay
-
-[Expansion Download](https://modrinth.com/plugin/miniplaceholders-itemdisplay-expansion)
-
-[Wiki](https://modrinth.com/plugin/miniplaceholders-itemdisplay-expansion)
-
-```
-<item_display_main_hand:(name)>
-Displays the item that the player has in the main hand in chat.
-
-<item_display_off_hand:(name)>
-Displays the item that the player has in the off hand in chat.
-```
-
-## Insights
-
-[Insights Download](https://modrinth.com/plugin/insights)
-
-[Expansion Download](https://modrinth.com/plugin/miniplaceholders-insights-expansion)
-
-[Wiki](https://modrinth.com/plugin/miniplaceholders-insights-expansion)
-
-## tags
-
-[tags Download](https://hangar.papermc.io/broccoli/tags)
-
-[Wiki](https://hangar.papermc.io/broccoli/tags)
-
-```
-<tags_current>
-
-Displays the current player tag
-```
-
-## [Cobblemon](https://modrinth.com/mod/cobblemon)
-
-[Cobblemon Download](https://modrinth.com/mod/cobblemon)
-
-[Expansion Download](https://modrinth.com/mod/cobblemonplaceholders)
-
-[Wiki](https://github.com/PokeSkies/CobblemonPlaceholders/wiki/Placeholders)
-
-## Treasury
-
-[Treasury Download](https://hangar.papermc.io/ArcanePlugins/Treasury)
-
-[Wiki](https://github.com/ArcanePlugins/Treasury/wiki/Treasury-Placeholders)
-
-## Floodgate
-
-[Floodgate Download](https://geysermc.org/download)
-
-[Expansion Download](https://modrinth.com/plugin/miniplaceholders-floodgate-expansion)
-
-[Wiki](https://modrinth.com/plugin/miniplaceholders-floodgate-expansion)
-
-## JoinProtection
-
-[JoinProtection Download](https://modrinth.com/plugin/joinprotection)
-
-[Wiki](https://modrinth.com/plugin/joinprotection)
-
-## ImpactorPlaceholders
-
-[ImpactorPlaceholders Download](https://github.com/PokeSkies/ImpactorPlaceholders)
-
-[Wiki](https://github.com/PokeSkies/ImpactorPlaceholders)
-
-## Noble Whitelist
-
-[Noble Whitelist Download](https://modrinth.com/plugin/noble-whitelist)
-
-[Wiki](https://github.com/NobelD/NobleWhitelist/wiki/NWLPlaceholders#placeholders)
-
-## Carbon
-
-[Carbon Download](https://modrinth.com/plugin/carbon)
-
-```
-<carbonchat_party>
-<carbonchat_nickname>
-<carbonchat_displayname>
-<carbonchat_channelname>
-```
-
-## Chunky
-
-## Noble Whitelist
-
-[Chunky Download](https://modrinth.com/plugin/chunky)
-
-[Expansion Download](https://modrinth.com/plugin/miniplaceholders-chunky-expansion)
-
-[Wiki](https://modrinth.com/plugin/miniplaceholders-chunky-expansion)
