@@ -11,7 +11,8 @@ To use MiniPlaceholders API, you need Java 17 at least
 **If you want to use the MiniPlaceholders API in a Fabric mod by either registering Expansions or getting placeholders from other mods, check out the Developer Fabric Setup guide**
 
 ## API Module ![](https://img.shields.io/maven-central/v/io.github.miniplaceholders/miniplaceholders-api?style=flat-square)
-**[Javadocs](https://javadoc.io/doc/io.github.miniplaceholders/miniplaceholders-api)** 
+
+[![Javadocs](https://github.com/MiniPlaceholders/MiniPlaceholders/assets/68704415/fd7a3c86-d377-48f2-8230-67f50cdf2db6)](https://javadoc.io/doc/io.github.miniplaceholders/miniplaceholders-api)
 
 
 #### Gradle
@@ -35,7 +36,8 @@ dependencies {
 ```
 
 ## Kotlin Extra ![](https://img.shields.io/maven-central/v/io.github.miniplaceholders/miniplaceholders-kotlin-ext?style=flat-square)
-**[Javadocs](https://javadoc.io/doc/io.github.miniplaceholders/miniplaceholders-kotlin-ext)** 
+
+[![Javadocs](https://github.com/MiniPlaceholders/MiniPlaceholders/assets/68704415/fd7a3c86-d377-48f2-8230-67f50cdf2db6)](https://javadoc.io/doc/io.github.miniplaceholders/miniplaceholders-kotlin-ext)
 
 Kotlin Extra is an API submodule that makes it easy to develop Expansions in Kotlin environments.
 
