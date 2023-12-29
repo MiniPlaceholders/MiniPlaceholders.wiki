@@ -6,53 +6,54 @@
 
 ## Index
 - A
-  - AuthMeVelocity
+  - [AuthMeVelocity](https://github.com/MiniPlaceholders/MiniPlaceholders/wiki/Placeholders#authmevelocity)
 - B
-  - Bending
+  - [Bending](https://github.com/MiniPlaceholders/MiniPlaceholders/wiki/Placeholders#bending)
 - C
-  - Carbon
-  - ChatRegulator
-  - ClientCatcher
-  - creative-faces
-  - Cobblemon
+  - [Carbon](https://github.com/MiniPlaceholders/MiniPlaceholders/wiki/Placeholders#carbon)
+  - [ChatRegulator](https://github.com/MiniPlaceholders/MiniPlaceholders/wiki/Placeholders#chatregulator)
+  - [Chunky](https://github.com/MiniPlaceholders/MiniPlaceholders/wiki/Placeholders#chunky)
+  - [ClientCatcher](https://github.com/MiniPlaceholders/MiniPlaceholders/wiki/Placeholders#clientcatcher)
+  - [creative-faces](https://github.com/MiniPlaceholders/MiniPlaceholders/wiki/Placeholders#creative-faces)
+  - [Cobblemon](https://github.com/MiniPlaceholders/MiniPlaceholders/wiki/Placeholders#cobblemon)
 - D
 - E
-  - EpicGuard
-  - Expressions
+  - [EpicGuard](https://github.com/MiniPlaceholders/MiniPlaceholders/wiki/Placeholders#epicguard)
+  - [Expressions](https://github.com/MiniPlaceholders/MiniPlaceholders/wiki/Placeholders#expressions)
 - F
-  - Floodgate
+  - [Floodgate](https://github.com/MiniPlaceholders/MiniPlaceholders/wiki/Placeholders#floodgate)
 - G
 - H
 - I
-  - ItemDisplay
-  - Insights
+  - [ItemDisplay](https://github.com/MiniPlaceholders/MiniPlaceholders/wiki/Placeholders#itemdisplay)
+  - [Insights](https://github.com/MiniPlaceholders/MiniPlaceholders/wiki/Placeholders#insights)
   - ImpactorPlaceholders
 - J
   - JoinProtection
 - K
 - L
-  - LuckPerms
+  - [LuckPerms](https://github.com/MiniPlaceholders/MiniPlaceholders/wiki/Placeholders#luckperms)
 - M
 - N
-  - Noble Whitelist
+  - [Noble Whitelist](https://github.com/MiniPlaceholders/MiniPlaceholders/wiki/Placeholders#noble-whitelist)
 - O
 - P
-  - PlaceholderAPI
-  - Player
+  - [PlaceholderAPI](https://github.com/MiniPlaceholders/MiniPlaceholders/wiki/Placeholders#placeholderapi)
+  - [Player](https://github.com/MiniPlaceholders/MiniPlaceholders/wiki/Placeholders#player-expansion)
   - [Proxy](https://github.com/MiniPlaceholders/MiniPlaceholders/wiki/Placeholders#proxy-expansion)
 - Q
 - R
 - S
   - [Server](https://github.com/MiniPlaceholders/MiniPlaceholders/wiki/Placeholders#server-expansion)
-  - Spark
+  - [Spark](https://github.com/MiniPlaceholders/MiniPlaceholders/wiki/Placeholders#spark)
 - T
-  - tags
-  - Treasury
+  - [tags](https://github.com/MiniPlaceholders/MiniPlaceholders/wiki/Placeholders#tags)
+  - [Treasury](https://github.com/MiniPlaceholders/MiniPlaceholders/wiki/Placeholders#treasury)
 - U
-  - unemojis
+  - [unemojis](https://github.com/MiniPlaceholders/MiniPlaceholders/wiki/Placeholders#unemojis)
 - V
-  - Vault
-  - ViaVersion
+  - [Vault](https://github.com/MiniPlaceholders/MiniPlaceholders/wiki/Placeholders#vault)
+  - [ViaVersion](https://github.com/MiniPlaceholders/MiniPlaceholders/wiki/Placeholders#viaversion)
 - W
 - X
 - Y
