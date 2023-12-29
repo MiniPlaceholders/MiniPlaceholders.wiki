@@ -2,7 +2,7 @@ MiniPlaceholders is a plugin and mod that allows you to register global placehol
 
 Requires [Paper](https://papermc.io/software/paper) 1.19.3 and higher, [Velocity](https://papermc.io/software/velocity) 3.1.2 and higher, [Fabric](https://fabricmc.net/) 1.19.4+ or [Sponge](https://spongepowered.org/) API 8+.
 
-To continue, you first need knowledge of [MiniMessage](https://docs.adventure.kyori.net/minimessage/index.html)
+To continue, you first need knowledge of [MiniMessage](https://docs.adventure.kyori.net/minimessage/index.html). To see how to use the MiniMessage API in MiniPlaceholders, [check this section](https://github.com/MiniPlaceholders/MiniPlaceholders/wiki/MiniMessage-API-in-MiniPlaceholders).
 
 To use MiniPlaceholders API, you need Java 17 at least
 
