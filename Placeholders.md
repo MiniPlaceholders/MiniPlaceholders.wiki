@@ -427,3 +427,13 @@ Displays the current player tag
 <carbonchat_displayname>
 <carbonchat_channelname>
 ```
+
+## Chunky
+
+## Noble Whitelist
+
+[Chunky Download](https://modrinth.com/plugin/chunky)
+
+[Expansion Download](https://modrinth.com/plugin/miniplaceholders-chunky-expansion)
+
+[Wiki](https://modrinth.com/plugin/miniplaceholders-chunky-expansion)
