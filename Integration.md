@@ -27,7 +27,7 @@ Player playerTwo = event.getAttacker();
 
 TagResolver resolver = MiniPlaceholders.getRelationalPlaceholders(mainPlayer, playerTwo);
 
-Component parsedMessage = MiniMessage.miniMessage().deserialize("Player name: <player_name>, Attacker Name: <example_war_plugin_attacker_name>", resolver);
+Component parsedMessage = MiniMessage.miniMessage().deserialize("Player name: <player_name>, Attacker Name: <example_war_plugin_rel_attacker_name>", resolver);
 ```
 
 ## Single Expansion usage
@@ -38,7 +38,7 @@ You can also use unregistered Expansions to obtain placeholders. This can be use
 Expansion expansion = Expansion.builder("internal")
     .globalPlaceholder("sum", (queue, ctx) -> {
         int sum = 0;
-        while(queue.hasNext()){
+        while (queue.hasNext()) {
           sum += queue.pop().asInt().orElse(0);
         }
         return Tag.selfClosingInserting(Component.text(sum));
