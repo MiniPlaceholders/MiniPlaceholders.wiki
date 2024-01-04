@@ -43,3 +43,4 @@ In these plugins/mods you can use MiniPlaceholders placeholders in all your mess
 You can use these libraries in combination with the MiniPlaceholders API
 
 * ### [ProtocolSidebar](https://github.com/CatCoderr/ProtocolSidebar)
+* ### [ChatColorHandler](https://github.com/CoolDCB/ChatColorHandler)
