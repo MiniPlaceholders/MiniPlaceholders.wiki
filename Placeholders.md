@@ -40,6 +40,7 @@
 - P
   - [PlaceholderAPI](https://github.com/MiniPlaceholders/MiniPlaceholders/wiki/Placeholders#placeholderapi)
   - [Player](https://github.com/MiniPlaceholders/MiniPlaceholders/wiki/Placeholders#player-expansion)
+  - [PlotSquared *soon*](https://github.com/IntellectualSites/PlotSquared/pull/4284)
   - [Proxy](https://github.com/MiniPlaceholders/MiniPlaceholders/wiki/Placeholders#proxy-expansion)
 - Q
 - R
