@@ -38,6 +38,8 @@ In these plugins/mods you can use MiniPlaceholders placeholders in all your mess
 * ### [UltimateJQMessages](https://polymart.org/resource/ultimatejqmessages.4815)
 * ### [ProxyChat](https://modrinth.com/plugin/proxychat)
 * ### [VelocityInventory](https://github.com/smuddgge/VelocityInventory)
+* ### [CommandItem](https://github.com/tyonakaisan/CommandItem)
+* ### [ReallyFakePlayers](https://dev.bukkit.org/projects/really-fake-players)
 
 ## Libraries with MiniPlaceholders support
 You can use these libraries in combination with the MiniPlaceholders API
