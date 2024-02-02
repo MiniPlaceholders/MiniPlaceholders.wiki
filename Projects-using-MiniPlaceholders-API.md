@@ -40,6 +40,7 @@ In these plugins/mods you can use MiniPlaceholders placeholders in all your mess
 * ### [VelocityInventory](https://github.com/smuddgge/VelocityInventory)
 * ### [CommandItem](https://github.com/tyonakaisan/CommandItem)
 * ### [ReallyFakePlayers](https://dev.bukkit.org/projects/really-fake-players)
+* ### [WebhookChatLogger](https://github.com/fabianmakila/WebhookChatLogger)
 
 ## Libraries with MiniPlaceholders support
 You can use these libraries in combination with the MiniPlaceholders API
