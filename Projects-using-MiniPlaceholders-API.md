@@ -43,6 +43,8 @@ In these plugins/mods you can use MiniPlaceholders placeholders in all your mess
 * ### [WebhookChatLogger](https://github.com/fabianmakila/WebhookChatLogger)
 * ### [LogicalChat](https://www.spigotmc.org/resources/logicalchat-1-20x-best-chat-plugin.114302/)
 * ### [RunAway](https://github.com/xMrAfonso/Runway)
+* ### [UltimateMobCoins](https://hangar.papermc.io/ChimpGamer/UltimateMobCoins)
+* ### [bee-chat](https://github.com/beaver010/bee-chat)
 
 ## Libraries with MiniPlaceholders support
 You can use these libraries in combination with the MiniPlaceholders API
