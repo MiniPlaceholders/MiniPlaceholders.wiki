@@ -42,6 +42,7 @@ In these plugins/mods you can use MiniPlaceholders placeholders in all your mess
 * ### [ReallyFakePlayers](https://dev.bukkit.org/projects/really-fake-players)
 * ### [WebhookChatLogger](https://github.com/fabianmakila/WebhookChatLogger)
 * ### [LogicalChat](https://www.spigotmc.org/resources/logicalchat-1-20x-best-chat-plugin.114302/)
+* ### [RunAway](https://github.com/xMrAfonso/Runway)
 
 ## Libraries with MiniPlaceholders support
 You can use these libraries in combination with the MiniPlaceholders API
