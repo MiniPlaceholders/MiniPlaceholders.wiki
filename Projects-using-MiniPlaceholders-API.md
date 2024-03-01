@@ -45,6 +45,8 @@ In these plugins/mods you can use MiniPlaceholders placeholders in all your mess
 * ### [Runway](https://github.com/xMrAfonso/Runway)
 * ### [UltimateMobCoins](https://hangar.papermc.io/ChimpGamer/UltimateMobCoins)
 * ### [bee-chat](https://github.com/beaver010/bee-chat)
+* ### [UnlimitedNametags](https://github.com/alexdev03/UnlimitedNametags)
+* ### [Hermes](https://github.com/TitanPowered/Hermes)
 
 ## Libraries with MiniPlaceholders support
 You can use these libraries in combination with the MiniPlaceholders API
