@@ -48,6 +48,10 @@ In these plugins/mods you can use MiniPlaceholders placeholders in all your mess
 * ### [UnlimitedNametags](https://github.com/alexdev03/UnlimitedNametags)
 * ### [Hermes](https://github.com/TitanPowered/Hermes)
 * ### [SimplyNicks](https://github.com/SimplyVanilla/SimplyNicks)
+* ### [CreditLite](https://github.com/EncryptSL/CreditLite)
+* ### [MoreFishRemake](https://github.com/NamiUni/MoreFishRemake-WIP)
+* ### [Duels](https://github.com/GreenedDev/Duels)
+* ### [MineManiaUK](https://github.com/MineManiaUK/MineManiaChat)
 
 ## Libraries with MiniPlaceholders support
 You can use these libraries in combination with the MiniPlaceholders API
