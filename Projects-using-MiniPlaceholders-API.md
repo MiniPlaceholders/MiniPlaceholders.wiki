@@ -47,6 +47,7 @@ In these plugins/mods you can use MiniPlaceholders placeholders in all your mess
 * ### [bee-chat](https://github.com/beaver010/bee-chat)
 * ### [UnlimitedNametags](https://github.com/alexdev03/UnlimitedNametags)
 * ### [Hermes](https://github.com/TitanPowered/Hermes)
+* ### [SimplyNicks](https://github.com/SimplyVanilla/SimplyNicks)
 
 ## Libraries with MiniPlaceholders support
 You can use these libraries in combination with the MiniPlaceholders API
