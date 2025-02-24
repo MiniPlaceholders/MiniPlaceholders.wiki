@@ -22,7 +22,7 @@ repositories {
 }
 
 dependencies {
-  compileOnly("io.github.miniplaceholders:miniplaceholders-api:2.2.3")
+  compileOnly("io.github.miniplaceholders:miniplaceholders-api:2.3.0")
 }
 ```
 
@@ -31,7 +31,7 @@ dependencies {
 <dependency>
     <groupId>io.github.miniplaceholders</groupId>
     <artifactId>miniplaceholders-api</artifactId>
-    <version>2.2.3</version>
+    <version>2.3.0</version>
 </dependency>
 ```
 
@@ -50,6 +50,6 @@ repositories {
 }
 
 dependencies {
-  compileOnly("io.github.miniplaceholders:miniplaceholders-kotlin-ext:2.2.3")
+  compileOnly("io.github.miniplaceholders:miniplaceholders-kotlin-ext:2.3.0")
 }
 ```
