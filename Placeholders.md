@@ -7,8 +7,10 @@
 ## Index
 - A
   - [AuthMeVelocity](https://github.com/MiniPlaceholders/MiniPlaceholders/wiki/Placeholders#authmevelocity)
+  - [AFKPlus](https://github.com/NotAlexNoyle/MiniPlaceholders-AFKPlus)
 - B
   - [Bending](https://github.com/MiniPlaceholders/MiniPlaceholders/wiki/Placeholders#bending)
+  - [beanstalk](https://modrinth.com/plugin/beanstalk/)
 - C
   - [Carbon](https://github.com/MiniPlaceholders/MiniPlaceholders/wiki/Placeholders#carbon)
   - [ChatRegulator](https://github.com/MiniPlaceholders/MiniPlaceholders/wiki/Placeholders#chatregulator)
@@ -17,6 +19,7 @@
   - [creative-faces](https://github.com/MiniPlaceholders/MiniPlaceholders/wiki/Placeholders#creative-faces)
   - [Cobblemon](https://github.com/MiniPlaceholders/MiniPlaceholders/wiki/Placeholders#cobblemon)
 - D
+  - [Duels](https://github.com/MiniPlaceholders/MiniPlaceholders/wiki/Placeholders#duels)
 - E
   - [EpicGuard](https://github.com/MiniPlaceholders/MiniPlaceholders/wiki/Placeholders#epicguard)
   - [Expressions](https://github.com/MiniPlaceholders/MiniPlaceholders/wiki/Placeholders#expressions)
@@ -32,8 +35,10 @@
   - JoinProtection
 - K
 - L
+  - [LiteEco](https://github.com/EncryptSL/LiteEco)
   - [LuckPerms](https://github.com/MiniPlaceholders/MiniPlaceholders/wiki/Placeholders#luckperms)
 - M
+  - [Maintenance](https://hangar.papermc.io/kennytv/MaintenanceAddon)
 - N
   - [Noble Whitelist](https://github.com/MiniPlaceholders/MiniPlaceholders/wiki/Placeholders#noble-whitelist)
 - O
@@ -44,9 +49,14 @@
   - [Proxy](https://github.com/MiniPlaceholders/MiniPlaceholders/wiki/Placeholders#proxy-expansion)
 - Q
 - R
+  - [ReallyFakePlayers](https://github.com/marlester-dev/ReallyFakePlayers)
 - S
   - [Server](https://github.com/MiniPlaceholders/MiniPlaceholders/wiki/Placeholders#server-expansion)
   - [Spark](https://github.com/MiniPlaceholders/MiniPlaceholders/wiki/Placeholders#spark)
+  - [SayanVanish](https://github.com/MiniPlaceholders/MiniPlaceholders/wiki/Placeholders#sayan-vanish)
+  - [SkinsRestorer](https://github.com/MiniPlaceholders/MiniPlaceholders/wiki/Placeholders#skinsrestorer)
+  - [SimplyRank](https://github.com/SimplyVanilla/SimplyRank)
+  - [SimplyTAB](https://hangar.papermc.io/SimplyVanilla/SimplyTAB)
 - T
   - [tags](https://github.com/MiniPlaceholders/MiniPlaceholders/wiki/Placeholders#tags)
   - [Treasury](https://github.com/MiniPlaceholders/MiniPlaceholders/wiki/Placeholders#treasury)
@@ -148,6 +158,9 @@
 [Expansion Download](https://modrinth.com/mod/cobblemonplaceholders)
 
 [Wiki](https://github.com/PokeSkies/CobblemonPlaceholders/wiki/Placeholders)
+
+## Duels 
+[Duels Download](https://www.spigotmc.org/resources/duels-player-vs-player-with-restrictions-1-20-perfect-for-pvp-servers.114685/)
 
 ## EpicGuard
 
@@ -318,6 +331,16 @@ Returns true if the player is connected, otherwise false
 
 Return version of Velocity
 ```
+
+## Sayan vanish
+
+[Sayan Vanish Download](https://modrinth.com/plugin/sayanvanish)
+
+[Sayan Vanish Download](https://github.com/Syrent/sayanvanish-wiki/blob/b9c1b0ac8e3c5757872216111444493cffcbcd13/placeholders.md)
+
+## SkinsRestorer
+
+[SkinsRestorer Download](https://modrinth.com/plugin/skinsrestorer)
 
 ## Server Expansion
 **MiniPlaceholders Built-in expansion**
