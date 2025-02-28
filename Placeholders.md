@@ -62,6 +62,7 @@
   - [Treasury](https://github.com/MiniPlaceholders/MiniPlaceholders/wiki/Placeholders#treasury)
 - U
   - [unemojis](https://github.com/MiniPlaceholders/MiniPlaceholders/wiki/Placeholders#unemojis)
+  - [UltimateMobCoins](https://github.com/ChimpGamer/UltimateMobCoins)
 - V
   - [Vault](https://github.com/MiniPlaceholders/MiniPlaceholders/wiki/Placeholders#vault)
   - [ViaVersion](https://github.com/MiniPlaceholders/MiniPlaceholders/wiki/Placeholders#viaversion)
