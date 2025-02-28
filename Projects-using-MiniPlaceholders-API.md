@@ -52,7 +52,6 @@ In these plugins/mods you can use MiniPlaceholders placeholders in all your mess
 * ### [MoreFishRemake](https://github.com/NamiUni/MoreFishRemake-WIP)
 * ### [Duels](https://github.com/GreenedDev/Duels)
 * ### [mServerLinks](https://github.com/powercasgamer/mServerLinks)
-* ### [bee-chat](https://github.com/beaver010/bee-chat)
 * ### [zHub](https://github.com/MizuleDevelopmentORG/zHub)
 * ### [ChatColorHandler](https://github.com/OakLoaf/ChatColorHandler)
 * ### [DaisyLib](https://github.com/FireML-Dev/DaisyLib)
