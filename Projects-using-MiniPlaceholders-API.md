@@ -53,8 +53,6 @@ In these plugins/mods you can use MiniPlaceholders placeholders in all your mess
 * ### [Duels](https://github.com/GreenedDev/Duels)
 * ### [mServerLinks](https://github.com/powercasgamer/mServerLinks)
 * ### [zHub](https://github.com/MizuleDevelopmentORG/zHub)
-* ### [ChatColorHandler](https://github.com/OakLoaf/ChatColorHandler)
-* ### [DaisyLib](https://github.com/FireML-Dev/DaisyLib)
 * ### [TeamChat](https://modrinth.com/plugin/teamchat)
 
 ## Libraries with MiniPlaceholders support
@@ -62,3 +60,4 @@ You can use these libraries in combination with the MiniPlaceholders API
 
 * ### [ProtocolSidebar](https://github.com/CatCoderr/ProtocolSidebar)
 * ### [ChatColorHandler](https://github.com/CoolDCB/ChatColorHandler)
+* ### [DaisyLib](https://github.com/FireML-Dev/DaisyLib)
