@@ -51,7 +51,12 @@ In these plugins/mods you can use MiniPlaceholders placeholders in all your mess
 * ### [CreditLite](https://github.com/EncryptSL/CreditLite)
 * ### [MoreFishRemake](https://github.com/NamiUni/MoreFishRemake-WIP)
 * ### [Duels](https://github.com/GreenedDev/Duels)
-* ### [MineManiaUK](https://github.com/MineManiaUK/MineManiaChat)
+* ### [mServerLinks](https://github.com/powercasgamer/mServerLinks)
+* ### [bee-chat](https://github.com/beaver010/bee-chat)
+* ### [zHub](https://github.com/MizuleDevelopmentORG/zHub)
+* ### [ChatColorHandler](https://github.com/OakLoaf/ChatColorHandler)
+* ### [DaisyLib](https://github.com/FireML-Dev/DaisyLib)
+* ### [TeamChat](https://modrinth.com/plugin/teamchat)
 
 ## Libraries with MiniPlaceholders support
 You can use these libraries in combination with the MiniPlaceholders API
