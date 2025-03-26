@@ -32,6 +32,7 @@ dependencies {
     <groupId>io.github.miniplaceholders</groupId>
     <artifactId>miniplaceholders-api</artifactId>
     <version>2.3.0</version>
+    <scope>provided</scope>
 </dependency>
 ```
 
