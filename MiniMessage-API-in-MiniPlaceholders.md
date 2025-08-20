@@ -4,7 +4,7 @@ Here I will try to explain you in the best way how these APIs are related.
 # Obtaining Placeholders
 --- TODO ---
 ```JAVA
-final TagResolver resolver = MiniPlaceholders.getGlobalPlaceholders();
+final TagResolver resolver = MiniPlaceholders.globalPlaceholders();
 ```
 
 ```JAVA
@@ -97,7 +97,7 @@ For example, note that the user provides an argument with a legacy string (&) th
 ```JAVA
 builder.globalPlaceholder("context_example", (Context context, ArgumentQueue argumentQueue) -> {
   String argument = argumentQueue.popOr("Error: argument not provided");
-  // The LegacyUtils#parsePossibleLegacy method converts the text to minimessage format and, using the context, applies the corresponding placeholders.
-  return Tag.selfClosingInserting(LegacyUtils.parsePossibleLegacy(argument, context));
+  // The LegacyStrings#parsePossibleLegacy method converts the text to minimessage format and, using the context, applies the corresponding placeholders.
+  return Tag.selfClosingInserting(LegacyStrings.parsePossibleLegacy(argument, context));
 });
 ```
