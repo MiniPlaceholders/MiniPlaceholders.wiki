@@ -1,3 +1,6 @@
+> [!IMPORTANT]  
+> MiniPlaceholders v3 is about to be released, and several of the expansions shown here have not yet been updated to this version. Please be patient, as they will be updated over the coming days.
+
 ## Arguments
 
 `(argument)` = Optional
@@ -122,8 +125,6 @@
 
 [Chunky Download](https://modrinth.com/plugin/chunky)
 
-[Expansion Download](https://modrinth.com/plugin/miniplaceholders-chunky-expansion)
-
 [Wiki](https://modrinth.com/plugin/miniplaceholders-chunky-expansion)
 
 ## ClientCatcher
@@ -156,8 +157,6 @@
 
 [Cobblemon Download](https://modrinth.com/mod/cobblemon)
 
-[Expansion Download](https://modrinth.com/mod/cobblemonplaceholders)
-
 [Wiki](https://github.com/PokeSkies/CobblemonPlaceholders/wiki/Placeholders)
 
 ## Duels 
@@ -184,15 +183,15 @@
 
 [Floodgate Download](https://geysermc.org/download)
 
-[Expansion Download](https://modrinth.com/plugin/miniplaceholders-floodgate-expansion)
+[Expansion Download](https://github.com/MiniPlaceholders/Floodgate-Expansion/releases)
 
-[Wiki](https://modrinth.com/plugin/miniplaceholders-floodgate-expansion)
+[Wiki](https://github.com/MiniPlaceholders/Floodgate-Expansion)
 
 ## ItemDisplay
 
-[Expansion Download](https://modrinth.com/plugin/miniplaceholders-itemdisplay-expansion)
+[Expansion Download](https://github.com/MiniPlaceholders/ItemDisplay-Expansion/releases)
 
-[Wiki](https://modrinth.com/plugin/miniplaceholders-itemdisplay-expansion)
+[Wiki](https://github.com/MiniPlaceholders/ItemDisplay)
 
 ```
 <item_display_main_hand:(name)>
@@ -206,9 +205,9 @@ Displays the item that the player has in the off hand in chat.
 
 [Insights Download](https://modrinth.com/plugin/insights)
 
-[Expansion Download](https://modrinth.com/plugin/miniplaceholders-insights-expansion)
+[Expansion Download](https://github.com/MiniPlaceholders/Insights-Expansion/releases)
 
-[Wiki](https://modrinth.com/plugin/miniplaceholders-insights-expansion)
+[Wiki](https://github.com/MiniPlaceholders/Insights-Expansion)
 
 ## ImpactorPlaceholders
 
@@ -226,9 +225,9 @@ Displays the item that the player has in the off hand in chat.
 
 [LuckPerms Download](https://luckperms.net/)
 
-[Expansion Download](https://github.com/4drian3d/LuckPerms-Expansion)
+[Expansion Download](https://github.com/MiniPlaceholders/LuckPerms-Expansion/releases)
 
-[Wiki](https://github.com/4drian3d/LuckPerms-Expansion)
+[Wiki](https://github.com/MiniPlaceholders/LuckPerms-Expansion)
 
 ```
 - <luckperms_prefix>
@@ -254,23 +253,19 @@ Displays the item that the player has in the off hand in chat.
 
 [Wiki](https://github.com/NobelD/NobleWhitelist/wiki/NWLPlaceholders#placeholders)
 
-## PlaceholderAPI
+## PlaceholderAdapter
 
-[Bukkit PlaceholderAPI Download](https://hangar.papermc.io/HelpChat/PlaceholderAPI)
+*Previously PlaceholderAPI expansion*
 
-[PAPIProxyBridge Download](https://modrinth.com/plugin/papiproxybridge)
-
-[Expansion Download](https://modrinth.com/plugin/placeholderapi-expansion)
+[Expansion Download](https://github.com/MiniPlaceholders/PlaceholderAdapter-Expansion/releases)
 
 [Wiki](https://github.com/MiniPlaceholders/PlaceholderAPI-Expansion)
 
 ## Player
 
-**MiniPlaceholders Built-in expansion**
+[Expansion Download](https://github.com/MiniPlaceholders/Player-Expansion/releases)
 
-[Expansion Download](https://github.com/4drian3d/Player-Expansion)
-
-[Wiki](https://github.com/4drian3d/Player-Expansion)
+[Wiki](https://github.com/MiniPlaceholders/Player-Expansion)
 
 ### Velocity
 ```
@@ -310,9 +305,9 @@ Displays the item that the player has in the off hand in chat.
 - <player_tab_footer>
 ```
 
-## Proxy Expansion
+## PlatformInfo Expansion
 
-**MiniPlaceholders Built-in expansion**
+### Velocity Placeholders
 
 ```
 - <proxy_online_players:(server)>
@@ -333,18 +328,7 @@ Returns true if the player is connected, otherwise false
 Return version of Velocity
 ```
 
-## Sayan vanish
-
-[Sayan Vanish Download](https://modrinth.com/plugin/sayanvanish)
-
-[Sayan Vanish Download](https://github.com/Syrent/sayanvanish-wiki/blob/b9c1b0ac8e3c5757872216111444493cffcbcd13/placeholders.md)
-
-## SkinsRestorer
-
-[SkinsRestorer Download](https://modrinth.com/plugin/skinsrestorer)
-
-## Server Expansion
-**MiniPlaceholders Built-in expansion**
+### Paper Placeholders
 
 ```
 - <server_name>
@@ -406,11 +390,21 @@ Returns the list of enabled datapacks
 Returns the number of enabled datapacks
 ```
 
+## Sayan vanish
+
+[Sayan Vanish Download](https://modrinth.com/plugin/sayanvanish)
+
+[Sayan Vanish Download](https://github.com/Syrent/sayanvanish-wiki/blob/b9c1b0ac8e3c5757872216111444493cffcbcd13/placeholders.md)
+
+## SkinsRestorer
+
+[SkinsRestorer Download](https://modrinth.com/plugin/skinsrestorer)
+
 ## Spark
 
 [Spark Download](https://spark.lucko.me/)
 
-[Expansion Download](https://modrinth.com/plugin/spark-expansion)
+[Expansion Download](https://github.com/MiniPlaceholders/Spark-Expansion/releases)
 
 [Wiki](https://github.com/MiniPlaceholders/Spark-Expansion)
 
@@ -447,17 +441,17 @@ Displays the current player tag
 
 [Vault Download](https://www.spigotmc.org/resources/vault.34315/)
 
-[Expansion Download](https://modrinth.com/plugin/miniplaceholders-vault-expansion)
+[Expansion Download](https://github.com/MiniPlaceholders/Vault-Expansion)
 
-[Wiki](https://modrinth.com/plugin/miniplaceholders-vault-expansion)
+[Wiki](https://github.com/MiniPlaceholders/Vault-Expansion)
 
 ## ViaVersion
 
 [ViaVersion Download](https://modrinth.com/plugin/viaversion)
 
-[Expansion Download](https://modrinth.com/plugin/miniplaceholders-viaversion-expansion)
+[Expansion Download](https://github.com/MiniPlaceholders/ViaVersion-Expansion)
 
-[Wiki](https://modrinth.com/plugin/miniplaceholders-viaversion-expansion)
+[Wiki](https://github.com/MiniPlaceholders/ViaVersion-Expansion)
 
 ```
 - <viaversion_player_protocol_version>
