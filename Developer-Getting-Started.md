@@ -1,14 +1,16 @@
 MiniPlaceholders is a plugin and mod that allows you to register global placeholders based on [Adventure Components](https://docs.advntr.dev/text.html) to be used in other plugin/mods instances.
 
-Requires [Paper](https://papermc.io/software/paper) 1.19.3 and higher, [Velocity](https://papermc.io/software/velocity) 3.1.2 and higher, [Fabric](https://fabricmc.net/) 1.19.4+ or [Sponge](https://spongepowered.org/) API 8+.
+Requires [Paper](https://papermc.io/software/paper) 1.21 and higher, [Velocity](https://papermc.io/software/velocity) 3.3.0 and higher, [Fabric](https://fabricmc.net/) 1.21.1+ or [Sponge](https://spongepowered.org/) API 8+.
 
 To continue, you first need knowledge of [MiniMessage](https://docs.adventure.kyori.net/minimessage/index.html). To see how to use the MiniMessage API in MiniPlaceholders, [check this section](https://github.com/MiniPlaceholders/MiniPlaceholders/wiki/MiniMessage-API-in-MiniPlaceholders).
 
-To use MiniPlaceholders API, you need Java 17 at least
+To use MiniPlaceholders API, you need Java 21 at least
 
 **Remember not to shade or relocate MiniMessage, as the platforms on which MiniPlaceholders run already have MiniMessage built in.** MiniPlaceholders is only compatible with projects using native API, if you use Adventure Platform Bukkit either relocated or integrated, MiniPlaceholders will not be able to work properly
 
-**If you want to use the MiniPlaceholders API in a Fabric mod by either registering Expansions or getting placeholders from other mods, check out the Developer Fabric Setup guide**
+If you want a template to create your next expansion, you can use our template https://github.com/MiniPlaceholders/Template-Expansion
+
+**This guide is updated for MiniPlaceholders v3. If you need a guide for MiniPlaceholders v2, you can view the change history on this wiki**
 
 ## API Module ![](https://img.shields.io/maven-central/v/io.github.miniplaceholders/miniplaceholders-api?style=flat-square)
 
@@ -22,7 +24,7 @@ repositories {
 }
 
 dependencies {
-  compileOnly("io.github.miniplaceholders:miniplaceholders-api:2.3.0")
+  compileOnly("io.github.miniplaceholders:miniplaceholders-api:3.0.0-SNAPSHOT")
 }
 ```
 
@@ -31,7 +33,7 @@ dependencies {
 <dependency>
     <groupId>io.github.miniplaceholders</groupId>
     <artifactId>miniplaceholders-api</artifactId>
-    <version>2.3.0</version>
+    <version>3.0.0-SNAPSHOT</version>
     <scope>provided</scope>
 </dependency>
 ```
@@ -51,6 +53,6 @@ repositories {
 }
 
 dependencies {
-  compileOnly("io.github.miniplaceholders:miniplaceholders-kotlin-ext:2.3.0")
+  compileOnly("io.github.miniplaceholders:miniplaceholders-kotlin-ext:3.0.0-SNAPSHOT")
 }
 ```
