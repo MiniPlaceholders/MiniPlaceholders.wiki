@@ -5,18 +5,21 @@ You can get the required plugin placeholders whenever you want, from the methods
 ### Global
 
 ```JAVA
-TagResolver resolver = MiniPlaceholders.getGlobalPlaceholders();
+TagResolver resolver = MiniPlaceholders.globalPlaceholders();
 
 Component parsedMessage = MiniMessage.miniMessage().deserialize("Online Players: <proxy_online_players>", resolver);
 ```
+
+> [!NOTE]  
+> Starting with MiniPlaceholders v3, the returned TagResolvers do not depend on an Audience or a RelationalAudience. This was done to modernize the API, improve placeholder processing performance, and avoid potential issues when caching TagResolvers.
 
 ### Audience
 ```JAVA
 Player player = event.getPlayer();
 
-TagResolver resolver = MiniPlaceholders.getAudiencePlaceholders(player);
+TagResolver resolver = MiniPlaceholders.audiencePlaceholders();
 
-Component parsedMessage = MiniMessage.miniMessage().deserialize("Player name: <player_name>", resolver);
+Component parsedMessage = MiniMessage.miniMessage().deserialize("Player name: <player_name>", player, resolver);
 ```
 
 ### Relational
@@ -25,9 +28,9 @@ Component parsedMessage = MiniMessage.miniMessage().deserialize("Player name: <p
 Player mainPlayer = event.getPlayer();
 Player playerTwo = event.getAttacker();
 
-TagResolver resolver = MiniPlaceholders.getRelationalPlaceholders(mainPlayer, playerTwo);
+TagResolver resolver = MiniPlaceholders.relationalPlaceholders();
 
-Component parsedMessage = MiniMessage.miniMessage().deserialize("Player name: <player_name>, Attacker Name: <example_war_plugin_rel_attacker_name>", resolver);
+Component parsedMessage = MiniMessage.miniMessage().deserialize("Player name: <player_name> Attacker Name: <example_war_plugin_rel_attacker_name>", new RelationalAudience<>(mainPlayer, playerTwo), resolver);
 ```
 
 ## Single Expansion usage
