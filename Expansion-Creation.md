@@ -1,3 +1,6 @@
+> [!NOTE]  
+> If you are looking for how to create a standalone jar for your expansion, check out how to create an [Expansion Provider](https://github.com/MiniPlaceholders/MiniPlaceholders/wiki/Expansion-Providers) first.
+
 To create an Expansion, you must create an Expansion.Builder
 
 ```JAVA
@@ -70,7 +73,7 @@ It will only filter with the existing filters, if the class filter is null, it w
 
 ### Expansion Registration
 
-**If you are using a Dynamic Expansion, this process is performed by MiniPlaceholders itself when loading the expansion, so you can skip this section.**
+**If you are using a [Expansion Provider](https://github.com/MiniPlaceholders/MiniPlaceholders/wiki/Expansion-Providers), this process is performed by MiniPlaceholders itself when loading the expansion, so you can skip this section.**
 
 You can register the expansion for use in MiniPlaceholders main class static methods.
 
