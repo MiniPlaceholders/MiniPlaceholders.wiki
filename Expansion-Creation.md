@@ -8,7 +8,7 @@ The `Expansion#builder` method receives a String argument, this will be the name
 
 ## Placeholders Creation
 
-In each placeholder registration method you are provided with [ArgumentQueue](https://jd.adventure.kyori.net/text-minimessage/4.10.1/net/kyori/adventure/text/minimessage/tag/resolver/ArgumentQueue.html) and [Context](https://jd.adventure.kyori.net/text-minimessage/4.10.1/net/kyori/adventure/text/minimessage/Context.html) arguments that come from [MiniMessage](https://docs.adventure.kyori.net/minimessage/api.html#handling-arguments). This is so that you can make powerful placeholders that support arguments
+In each placeholder registration method you are provided with [ArgumentQueue](https://jd.advntr.dev/text-minimessage/4.24.0/net/kyori/adventure/text/minimessage/tag/resolver/ArgumentQueue.html) and [Context](https://jd.advntr.dev/text-minimessage/4.24.0/net/kyori/adventure/text/minimessage/Context.html) arguments that come from [MiniMessage](https://docs.adventure.kyori.net/minimessage/api.html#handling-arguments). This is so that you can make powerful placeholders that support arguments
 
 In each placeholder registration method, you have to return a Tag with the required component modification, see the [MiniMessage documentation for more information](https://docs.adventure.kyori.net/minimessage/api.html#tags)
 
@@ -23,7 +23,7 @@ builder.globalPlaceholder("online_players", (queue, ctx) -> {
 
     // At the end you must return a Tag according to the information you have computed    
     // For example, this is an empty Tag that inserts an empty component
-    return TagUtils.EMPTY_TAG;
+    return Tags.EMPTY_TAG;
 });
 ```
 
@@ -39,7 +39,7 @@ builder.audiencePlaceholder("player_name", (audience, queue, ctx) -> {
 
     // At the end you must return a Tag according to the information you have computed    
     // For example, this is an empty Tag that inserts an empty component
-    return TagUtils.EMPTY_TAG;
+    return Tags.EMPTY_TAG;
 });
 ```
 
@@ -53,24 +53,24 @@ builder.relationalPlaceholder("are_enemies", (audience, otherAudience, queue, ct
 
     // At the end you must return a Tag according to the information you have computed    
     // For example, this is an empty Tag that inserts an empty component
-    return TagUtils.EMPTY_TAG;
+    return Tags.EMPTY_TAG;
 });
 ```
 
 ### Filters
-In the builder you are provided with filters to ensure that whether or not the audiences received in the relational and audience placeholders inherit from the required type, so that you can cast the audience without the possibility of a ClassCastException
-```JAVA
-builder.filter(Player.class);
-```
+When creating placeholders, you have the ability to add a filter to configure what type of audience can process your placeholder.
 
-In addition, you can filter by means of a Predicate for better filtering. This filter will be performed after the class filter in case it is not null, so you can also cast without problems here
+Unlike MiniPlaceholders v2, you are not provided with an audience filter that can be applied to the audiences to be processed. Instead, you are provided with a type-safe and more efficient experience.
+
 ```JAVA
-builder.filter(aud -> aud instanceof Player && aud instanceof Identified);
+builder.audiencePlaceholder(Player.class, "example_placeholder", (Player player, ArgumentQueue queue, Context ctx) -> null);
 ```
 
 It will only filter with the existing filters, if the class filter is null, it will only filter by the Predicate, and if both are null, no audience filtering will be performed
 
 ### Expansion Registration
+
+**If you are using a Dynamic Expansion, this process is performed by MiniPlaceholders itself when loading the expansion, so you can skip this section.**
 
 You can register the expansion for use in MiniPlaceholders main class static methods.
 
