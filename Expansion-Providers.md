@@ -47,3 +47,58 @@ In the loadRequirement() method, you must return the requirements that must be m
 > Remember **not** to register your expansion before returning it in the provideExpansion method.
 
 For an example of an expansion that has already been created, you can check out the [Template expansion](https://github.com/MiniPlaceholders/Template-Expansion). You can also use it as a base for your next expansion!
+
+## Advanced Usage
+
+There are certain cases in which you may need the server instance of each platform or the MiniPlaceholders plugin instance, either to register a messaging channel plugin, obtain instances from other projects, or for other reasons.
+
+For this reason, MiniPlaceholders v3 implemented a basic injection system, through which you can obtain the server instance on which MiniPlaceholders is running or the MiniPlaceholders initializer itself.
+
+```JAVA
+package io.github.miniplaceholders.expansion.example;
+
+import io.github.miniplaceholders.api.Expansion;
+import io.github.miniplaceholders.api.provider.ExpansionProvider;
+import io.github.miniplaceholders.api.provider.LoadRequirement;
+import io.github.miniplaceholders.api.provider.PlatformData;
+import net.kyori.adventure.text.minimessage.tag.Tag;
+import team.unnamed.inject.Inject;
+
+public final class ExampleExpansionProvider implements ExpansionProvider {
+    // For a better experience for developers who are unfamiliar with injection,
+    // dependency injection is performed exclusively by fields.
+    // Objects cannot be injected through the constructor, which must be empty.
+    @Inject
+    private PlatformData platformData;
+
+    @Override
+    public Expansion provideExpansion() {
+        // In Paper it will be org.bukkit.Server,
+        // in Velocity it will be com.velocitypowered.api.proxy.ProxyServer,
+        // in Sponge it will be org.spongepowered.api.Server,
+        // and in Fabric it will be net.minecraft.server.MinecraftServer.
+        final Object serverInstance = platformData.serverInstance();
+        // In Paper it will be org.bukkit.plugin.java.JavaPlugin,
+        // in Velocity it will be io.github.miniplaceholders.velocity.VelocityPlugin,
+        // in Sponge it will be io.github.miniplaceholders.sponge.SpongePlugin,
+        // and in Fabric it will be net.fabricmc.api.ModInitializer.
+        final Object complementInstance = platformData.complementInstance();
+
+        return Expansion.builder("example")
+                .author("MiniPlaceholders Contributors")
+                .version("1.0.0")
+                .globalPlaceholder("some_placeholder", (queue, ctx) -> {
+                    return Tag.preProcessParsed("Helloooooooo");
+                }).build();
+    }
+
+    @Override
+    public LoadRequirement loadRequirement() {
+        return LoadRequirement.platform(Platform.PAPER);
+    }
+}
+
+```
+
+> [!CAUTION]
+> Due to the injection process, you should not include any classes that cannot be present at runtime in your class that implements ExpansionProvider, for example, in expansions that obtain information from other plugins that will be filtered with the loadRequirement() method. Try to delegate these cases to a separate static class from your Expansion.
