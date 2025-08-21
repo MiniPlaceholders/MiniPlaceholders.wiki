@@ -73,7 +73,9 @@ It will only filter with the existing filters, if the class filter is null, it w
 
 ### Expansion Registration
 
-**If you are using a [Expansion Provider](https://github.com/MiniPlaceholders/MiniPlaceholders/wiki/Expansion-Providers), this process is performed by MiniPlaceholders itself when loading the expansion, so you can skip this section.**
+> [!NOTE]  
+> **If you are using a [Expansion Provider](https://github.com/MiniPlaceholders/MiniPlaceholders/wiki/Expansion-Providers), this process is performed by MiniPlaceholders itself when loading the expansion, so you can skip this section.**
+
 
 You can register the expansion for use in MiniPlaceholders main class static methods.
 
