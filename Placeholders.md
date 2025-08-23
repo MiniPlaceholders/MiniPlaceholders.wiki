@@ -1,11 +1,13 @@
 > [!IMPORTANT]  
 > MiniPlaceholders v3 is about to be released, and several of the expansions shown here have not yet been updated to this version. Please be patient, as they will be updated over the coming days.
 
-## Arguments
 
-`(argument)` = Optional
-
-`[argument]` = Required
+> [!NOTE]  
+> **LEGEND**
+> 
+> `(argument)` = Optional
+>
+> `[argument]` = Required
 
 ## Index
 - A
@@ -13,7 +15,7 @@
   - [AFKPlus](https://github.com/NotAlexNoyle/MiniPlaceholders-AFKPlus)
 - B
   - [Bending](https://github.com/MiniPlaceholders/MiniPlaceholders/wiki/Placeholders#bending)
-  - [beanstalk](https://modrinth.com/plugin/beanstalk/)
+  - [beanstalk](https://github.com/MiniPlaceholders/MiniPlaceholders/wiki/Placeholders#beanstalk)
 - C
   - [Carbon](https://github.com/MiniPlaceholders/MiniPlaceholders/wiki/Placeholders#carbon)
   - [ChatRegulator](https://github.com/MiniPlaceholders/MiniPlaceholders/wiki/Placeholders#chatregulator)
@@ -38,23 +40,23 @@
   - JoinProtection
 - K
 - L
-  - [LiteEco](https://github.com/EncryptSL/LiteEco)
+  - [LiteEco](https://github.com/MiniPlaceholders/MiniPlaceholders/wiki/Placeholders#liteeco)
   - [LuckPerms](https://github.com/MiniPlaceholders/MiniPlaceholders/wiki/Placeholders#luckperms)
 - M
-  - [Maintenance](https://hangar.papermc.io/kennytv/MaintenanceAddon)
+  - [Maintenance](https://github.com/MiniPlaceholders/MiniPlaceholders/wiki/Placeholders#maintenance)
 - N
   - [Noble Whitelist](https://github.com/MiniPlaceholders/MiniPlaceholders/wiki/Placeholders#noble-whitelist)
 - O
 - P
-  - [PlaceholderAPI](https://github.com/MiniPlaceholders/MiniPlaceholders/wiki/Placeholders#placeholderapi)
+  - [PlaceholderAdapter](https://github.com/MiniPlaceholders/MiniPlaceholders/wiki/Placeholders#placeholderadapter)
+  - [PlatformInfo](https://github.com/MiniPlaceholders/MiniPlaceholders/wiki/Placeholders#platforminfo)
   - [Player](https://github.com/MiniPlaceholders/MiniPlaceholders/wiki/Placeholders#player-expansion)
   - [PlotSquared *soon*](https://github.com/IntellectualSites/PlotSquared/pull/4284)
-  - [Proxy](https://github.com/MiniPlaceholders/MiniPlaceholders/wiki/Placeholders#proxy-expansion)
+  - [PremiumVanish](https://github.com/MiniPlaceholders/MiniPlaceholders/wiki/Placeholders#premiumvanish)
 - Q
 - R
-  - [ReallyFakePlayers](https://github.com/marlester-dev/ReallyFakePlayers)
+  - [ReallyFakePlayers](https://github.com/MiniPlaceholders/MiniPlaceholders/wiki/Placeholders#reallyfakeplayers)
 - S
-  - [Server](https://github.com/MiniPlaceholders/MiniPlaceholders/wiki/Placeholders#server-expansion)
   - [Spark](https://github.com/MiniPlaceholders/MiniPlaceholders/wiki/Placeholders#spark)
   - [SayanVanish](https://github.com/MiniPlaceholders/MiniPlaceholders/wiki/Placeholders#sayan-vanish)
   - [SkinsRestorer](https://github.com/MiniPlaceholders/MiniPlaceholders/wiki/Placeholders#skinsrestorer)
@@ -74,9 +76,10 @@
 - Y
 - Z
 
-## AuthmeVelocity
+## [AuthmeVelocity](https://modrinth.com/plugin/authmevelocity)
 
-[AuthMeVelocity Download](https://modrinth.com/plugin/authmevelocity)
+> [!NOTE]  
+> Built-in expansion
 
 [Wiki](https://github.com/4drian3d/AuthmeVelocity)
 
@@ -84,11 +87,34 @@
 - <authme_is_logged>
 
 - <authme_is_player_logger:[player name]>
+
 ```
 
-## Bending
+## [AFKPlus](https://github.com/NotAlexNoyle/MiniPlaceholders-AFKPlus)
 
-[Bending Download](https://modrinth.com/plugin/bending)
+```
+<afkplus_status>
+<afkplus_afktime>
+<afkplus_totaltimeafk>
+<afkplus_playersafk>
+```
+
+## [beanstalk](https://modrinth.com/plugin/beanstalk/)
+
+> [!NOTE]  
+> Built-in expansion
+
+```
+- <beanstalk_status>
+
+- <beanstalk_remaining>
+```
+
+
+## [Bending]((https://modrinth.com/plugin/bending))
+
+> [!NOTE]  
+> Built-in expansion
 
 [Wiki](https://github.com/PrimordialMoros/Bending/wiki/Placeholders)
 
@@ -100,9 +126,10 @@
 - <bending_ability_info>
 ```
 
-## Carbon
+## [Carbon](https://modrinth.com/plugin/carbon)
 
-[Carbon Download](https://modrinth.com/plugin/carbon)
+> [!NOTE]  
+> Built-in expansion
 
 ```
 <carbonchat_party>
@@ -111,9 +138,10 @@
 <carbonchat_channelname>
 ```
 
-## ChatRegulator
+## [ChatRegulator](https://modrinth.com/plugin/chatregulator)
 
-[ChatRegulator Download](https://modrinth.com/plugin/chatregulator)
+> [!NOTE]  
+> Built-in expansion
 
 [Wiki](https://github.com/4drian3d/ChatRegulator)
 
@@ -127,9 +155,10 @@
 
 [Wiki](https://modrinth.com/plugin/miniplaceholders-chunky-expansion)
 
-## ClientCatcher
+## [ClientCatcher](https://modrinth.com/plugin/clientcatcher)
 
-[ClientCatcher Download](https://modrinth.com/plugin/clientcatcher)
+> [!NOTE]  
+> Built-in expansion
 
 [Wiki](https://modrinth.com/plugin/clientcatcher)
 
@@ -143,9 +172,10 @@
 - <clientcatcher_player_mods:[player name]>
 ```
 
-## Creative-faces
+## [Creative-faces](https://modrinth.com/plugin/creative-faces)
 
-[Creative-Faces Download](https://modrinth.com/plugin/creative-faces)
+> [!NOTE]  
+> Built-in expansion
 
 [Wiki](https://modrinth.com/plugin/creative-faces)
 
@@ -153,24 +183,30 @@
 - <faces_player>
 ```
 
-## [Cobblemon](https://modrinth.com/mod/cobblemon)
+## Cobblemon
 
 [Cobblemon Download](https://modrinth.com/mod/cobblemon)
 
+[Cobblemon Expansion Download](https://modrinth.com/mod/cobblemonplaceholders)
+
 [Wiki](https://github.com/PokeSkies/CobblemonPlaceholders/wiki/Placeholders)
 
-## Duels 
-[Duels Download](https://www.spigotmc.org/resources/duels-player-vs-player-with-restrictions-1-20-perfect-for-pvp-servers.114685/)
+## [Duels](https://www.spigotmc.org/resources/duels-player-vs-player-with-restrictions-1-20-perfect-for-pvp-servers.114685/) 
 
-## EpicGuard
+> [!NOTE]  
+> Built-in expansion
 
-[EpicGuard Download](https://modrinth.com/plugin/epicguard)
+## [EpicGuard](https://modrinth.com/plugin/epicguard)
+
+> [!NOTE]  
+> Built-in expansion
 
 [Wiki](https://modrinth.com/plugin/epicguard)
 
-## Expresions
+## [Expresions](https://modrinth.com/plugin/expressions-expansion)
 
-[Expansion Download](https://modrinth.com/plugin/expressions-expansion)
+> [!NOTE]  
+> Standalone expansion
 
 [Wiki](https://github.com/Sliman4/Expressions-Expansion#expressions-expansion)
 
@@ -187,9 +223,12 @@
 
 [Wiki](https://github.com/MiniPlaceholders/Floodgate-Expansion)
 
-## ItemDisplay
+## [ItemDisplay](https://github.com/MiniPlaceholders/ItemDisplay-Expansion/releases)
 
-[Expansion Download](https://github.com/MiniPlaceholders/ItemDisplay-Expansion/releases)
+> [!NOTE]  
+> Standalone expansion
+
+[Expansion Download]
 
 [Wiki](https://github.com/MiniPlaceholders/ItemDisplay)
 
@@ -209,17 +248,24 @@ Displays the item that the player has in the off hand in chat.
 
 [Wiki](https://github.com/MiniPlaceholders/Insights-Expansion)
 
-## ImpactorPlaceholders
+## Impactor
+
+[Impactor Download](https://modrinth.com/mod/impactor)
 
 [ImpactorPlaceholders Download](https://github.com/PokeSkies/ImpactorPlaceholders)
 
 [Wiki](https://github.com/PokeSkies/ImpactorPlaceholders)
 
-## JoinProtection
+## [JoinProtection](https://modrinth.com/plugin/joinprotection)
 
-[JoinProtection Download](https://modrinth.com/plugin/joinprotection)
+> [!NOTE]  
+> Built-in expansion
 
 [Wiki](https://modrinth.com/plugin/joinprotection)
+
+## [LiteEco](https://github.com/EncryptSL/LiteEco)
+
+[Placeholders Wiki](https://github.com/EncryptSL/LiteEco/wiki/Placeholders)
 
 ## LuckPerms
 
@@ -247,65 +293,31 @@ Displays the item that the player has in the off hand in chat.
 - <luckperms_inherits_group>
 ```
 
+## [Maintenance](https://hangar.papermc.io/kennytv/MaintenanceAddon)
+
+```
+<maintenance_status>
+```
+
 ## Noble Whitelist
+
+> [!NOTE]  
+> Built-in expansion
 
 [Noble Whitelist Download](https://modrinth.com/plugin/noble-whitelist)
 
 [Wiki](https://github.com/NobelD/NobleWhitelist/wiki/NWLPlaceholders#placeholders)
 
-## PlaceholderAdapter
+## [PlaceholderAdapter](https://github.com/MiniPlaceholders/PlaceholderAdapter-Expansion)
 
 *Previously PlaceholderAPI expansion*
 
-[Expansion Download](https://github.com/MiniPlaceholders/PlaceholderAdapter-Expansion/releases)
+[Wiki](https://github.com/MiniPlaceholders/PlaceholderAdapter-Expansion/blob/main/README.md)
 
-[Wiki](https://github.com/MiniPlaceholders/PlaceholderAPI-Expansion)
+## PlatformInfo
 
-## Player
-
-[Expansion Download](https://github.com/MiniPlaceholders/Player-Expansion/releases)
-
-[Wiki](https://github.com/MiniPlaceholders/Player-Expansion)
-
-### Velocity
-```
-- <player_name>
-
-- <player_client>
-
-- <player_ping>
-
-- <player_locale>
-
-- <player_current_server>
-
-- <player_mods>
-
-- <player_tab_header>
-
-- <player_tab_footer>
-```
-
-### Paper
-```
-- <player_name>
-
-- <player_displayname>
-
-- <player_ping>
-
-- <player_client>
-
-- <player_world>
-
-- <player_team>
-
-- <player_tab_header>
-
-- <player_tab_footer>
-```
-
-## PlatformInfo Expansion
+> [!NOTE]  
+> Standalone expansion
 
 ### Velocity Placeholders
 
@@ -328,7 +340,7 @@ Returns true if the player is connected, otherwise false
 Return version of Velocity
 ```
 
-### Paper Placeholders
+### Paper, Fabric, Sponge Placeholders
 
 ```
 - <server_name>
@@ -352,18 +364,6 @@ Shows you the maximum number of users that can enter the server
 Shows you the number of users who have ever logged in to the server
 
 **Be careful with this placeholder, it can be quite heavy depending on the number of registered players**
-
-- <server_tps_1>
-
-Shows you the ticks per second of the server 1 minute ago
-
-- `<server_tps_5>`
-
-Shows you the ticks per second of the server 5 minutes ago
-
-- <server_tps_15>
-
-Shows you the ticks per second of the server 15 minutes ago
 
 - <server_mspt>
 
@@ -390,15 +390,102 @@ Returns the list of enabled datapacks
 Returns the number of enabled datapacks
 ```
 
-## Sayan vanish
+## [Player](https://github.com/MiniPlaceholders/Player-Expansion)
 
-[Sayan Vanish Download](https://modrinth.com/plugin/sayanvanish)
+> [!NOTE]  
+> Standalone expansion
 
-[Sayan Vanish Download](https://github.com/Syrent/sayanvanish-wiki/blob/b9c1b0ac8e3c5757872216111444493cffcbcd13/placeholders.md)
+[Expansion Download]
 
-## SkinsRestorer
+[Wiki](https://github.com/MiniPlaceholders/Player-Expansion)
 
-[SkinsRestorer Download](https://modrinth.com/plugin/skinsrestorer)
+#### Velocity Placeholders
+```
+- <player_name>
+
+- <player_client>
+
+- <player_ping>
+
+- <player_locale>
+
+- <player_current_server>
+
+- <player_mods>
+
+- <player_tab_header>
+
+- <player_tab_footer>
+```
+
+#### Paper, Fabric, Sponge Placeholders
+```
+- <player_name>
+
+- <player_displayname>
+
+- <player_ping>
+
+- <player_client>
+
+- <player_world>
+
+- <player_team>
+
+- <player_tab_header>
+
+- <player_tab_footer>
+```
+
+## [PremiumVanish](https://modrinth.com/plugin/premiumvanish-expansion)
+
+```
+<premiumvanish_isvanished>
+<premiumvanish_vanishprefix>
+<premiumvanish_vanishsuffix>
+<premiumvanish_vanishedplayers>
+<premiumvanish_playercount>
+<premiumvanish_uselevel>
+<premiumvanish_seelevel>
+```
+
+## [ReallyFakePlayers](https://github.com/marlester-dev/ReallyFakePlayers)
+
+```
+<rfp_fakeplayers_count>
+<rfp_rfp_player_count_no_fakeplayers>
+```
+
+## [SayanVanish](https://modrinth.com/plugin/sayanvanish)
+
+> [!NOTE]  
+> Built-in expansion
+
+[SayanVanish Wiki](https://github.com/Syrent/sayanvanish-wiki/blob/b9c1b0ac8e3c5757872216111444493cffcbcd13/placeholders.md)
+
+## [SkinsRestorer](https://modrinth.com/plugin/skinsrestorer)
+
+
+> [!NOTE]  
+> Built-in expansion
+
+```
+<skinsrestorer_skin_name_or_empty>
+
+<skinsrestorer_skin_name_or_player_name>
+
+<skinsrestorer_texture_url_or_empty>
+
+<skinsrestorer_texture_url_or_steve>
+
+<skinsrestorer_texture_url_or_alex>
+
+<skinsrestorer_texture_id_or_empty>
+
+<skinsrestorer_texture_id_or_steve>
+
+<skinsrestorer_texture_id_or_alex>
+```
 
 ## Spark
 
@@ -409,9 +496,10 @@ Returns the number of enabled datapacks
 [Wiki](https://github.com/MiniPlaceholders/Spark-Expansion)
 
 
-## tags
+## [tags](https://hangar.papermc.io/broccoli/tags)
 
-[tags Download](https://hangar.papermc.io/broccoli/tags)
+> [!NOTE]  
+> Built-in expansion
 
 [Wiki](https://hangar.papermc.io/broccoli/tags)
 
@@ -421,17 +509,17 @@ Returns the number of enabled datapacks
 Displays the current player tag
 ```
 
-## Treasury
+## [Treasury](https://hangar.papermc.io/ArcanePlugins/Treasury)
 
-[Treasury Download](https://hangar.papermc.io/ArcanePlugins/Treasury)
+> [!NOTE]  
+> Built-in expansion
 
 [Wiki](https://github.com/ArcanePlugins/Treasury/wiki/Treasury-Placeholders)
 
 ## [unemojis](https://modrinth.com/plugin/unemojis)
 
-[unemojis Download](https://modrinth.com/plugin/unemojis)
-
-[Wiki](https://modrinth.com/plugin/unemojis)
+> [!NOTE]  
+> Built-in expansion
 
 ```
 - <unemoji_emoji:[id]>
